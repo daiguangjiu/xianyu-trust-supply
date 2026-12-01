@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>闲鱼 × 株式会社Trust 特价库存货源合作方案 v1.0</title>
+<title>闲鱼 × 日本 Trust 品牌库存 · 业务流程方案 v2.0</title>
 <style>
 :root{
   --navy:#15324f; --navy2:#23486b; --navy3:#35618a;
@@ -210,484 +210,638 @@ table.compact th,table.compact td{padding:6px 9px}
   .panel:first-child{page-break-before:avoid}
   .card,.kpi,.tbl-wrap{box-shadow:none;break-inside:avoid}
 }
-
-/* ===== 本方案扩展样式 ===== */
-.bars{margin:4px 0 2px}
-.bar-row{display:grid;grid-template-columns:118px 1fr 96px;gap:10px;align-items:center;margin-bottom:9px;font-size:12px}
-.bar-row .bl{color:#3d4b5c;font-weight:600;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar-track{background:#eef2f7;border-radius:5px;height:19px;overflow:hidden;border:1px solid #e3e8ef}
-.bar-fill{height:100%;border-radius:4px 0 0 4px;background:linear-gradient(90deg,#23486b,#4a7fae);display:flex;align-items:center;
-  justify-content:flex-end;padding-right:6px;color:#fff;font-size:10.5px;font-weight:700}
-.bar-fill.gold{background:linear-gradient(90deg,#b8861f,#dcae4e)}
-.bar-fill.red{background:linear-gradient(90deg,#a9382c,#d36a5c)}
-.bar-fill.green{background:linear-gradient(90deg,#26754d,#57a97b)}
-.bar-row .bv{color:var(--muted);font-size:11.5px;text-align:right;white-space:nowrap}
-.tier{border-radius:9px;padding:14px 16px;border:1px solid;margin-bottom:12px}
-.tier .th{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
-.tier .th .badge{font-size:12px;font-weight:800;color:#fff;padding:3px 10px;border-radius:5px;letter-spacing:.04em}
-.tier .th .tt{font-weight:700;font-size:14.5px;color:var(--navy)}
-.tier .th .cnt{font-size:11.5px;color:var(--muted);margin-left:auto}
-.tier .td{font-size:12.6px;color:#4a596b;line-height:1.75}
-.tier.s{background:var(--green-bg);border-color:var(--green-line)}
-.tier.s .badge{background:var(--green)}
-.tier.a{background:var(--blue-bg);border-color:var(--blue-line)}
-.tier.a .badge{background:var(--navy2)}
-.tier.b{background:var(--amber-bg);border-color:var(--amber-line)}
-.tier.b .badge{background:var(--amber)}
-.tier.c{background:var(--red-bg);border-color:var(--red-line)}
-.tier.c .badge{background:var(--red)}
-.pill{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:4px;line-height:1.4;white-space:nowrap}
-.pill.r{background:var(--red-bg);color:var(--red);border:1px solid var(--red-line)}
-.pill.a{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line)}
-.pill.g{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line)}
-.pill.b{background:var(--blue-bg);color:var(--navy2);border:1px solid var(--blue-line)}
-.pill.gd{background:var(--gold-bg);color:#8a6714;border:1px solid var(--gold-line)}
-.formula{background:#102c47;color:#eaf2f9;border-radius:9px;padding:16px 18px;font-size:13px;line-height:2;margin-bottom:14px}
-.formula .fl{font-size:10.5px;letter-spacing:.12em;color:#e8c46a;font-weight:700;margin-bottom:6px}
-.formula code{font-family:"SF Mono",Menlo,Consolas,monospace;color:#ffd9a8;font-size:12.5px}
-.formula .fn{color:#9fb9d0;font-size:11.5px;margin-top:8px;line-height:1.7}
-.diff td:first-child{font-weight:700;color:var(--navy);background:#fafbfd;white-space:nowrap;width:132px}
-.num{font-variant-numeric:tabular-nums}
-.big-num{font-size:27px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.2}
-.big-num em{font-style:normal;font-size:13px;color:var(--orange)}
-.gate{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
-.gate .g{background:#fbfcfe;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:8px;padding:13px 14px}
-.gate .g .gt{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:5px}
-.gate .g .gd2{font-size:11.8px;color:#4a596b;line-height:1.7}
-@media(max-width:900px){.gate{grid-template-columns:1fr}.bar-row{grid-template-columns:92px 1fr 76px}}
-@media print{.side{display:none}.wrap{display:block;padding:0}.panel{display:block!important;page-break-before:always}.panel:first-child{page-break-before:auto}}
 </style>
 </head>
 <body>
+
 <div class="hero">
   <div class="hero-inner">
     <div class="eyebrow"><span class="dot"></span>XIANYU × TRUST GROUP · BUSINESS PROPOSAL</div>
-    <h1>闲鱼 × 日本 <span class="accent">Trust 特价库存</span><br>货源合作与合规运营方案</h1>
-    <p class="hero-sub">基于《11月 特価品 在庫価格リスト》152 个 SKU 的全量结构化分析，针对「整箱起订的全新品牌库存」这一与二手代购完全不同的业务形态，给出合规分级、选品梯队、成本模型、系统链路与 90 天落地节奏。</p>
-    <div class="hero-meta"><span>版本 <b>v1.0 · 对外宣讲版</b></span><span>货源 <b>株式会社 Trust（大阪）</b></span><span>清单 <b>2026.11 · 14 页 / 152 SKU</b></span><span>定位 <b>独立方案 · 与 eco-ring 方案并列</b></span></div>
-    <div class="conclusion"><div class="lab">CORE JUDGEMENT</div>
-      <p>这份清单能做的不是「低价扫货」，而是<strong>把日本尾货变成一条合法、可验证、可复制的中国境内销售链路</strong>。整箱经营性进货在监管上只有一般贸易一条路径，因此<strong>先合规分级、再小批量验证、后数据化补货</strong>是唯一稳妥的顺序。首批 9 个 SKU、约 <strong>¥5,102 CNY</strong>，占全量货值 3.6%。</p></div>
+    <h1>闲鱼 × 日本 Trust 品牌库存<br><span class="accent">业务流程方案</span></h1>
+    <p class="hero-sub">以株式会社 Trust 的月度特价库存清单为供给基础，通过中国侧的商品选品、上架运营与客服服务，把日本品牌库存好物带到闲鱼消费者手中。全链路以 10 步标准流程为骨架、60 天免费仓储为履约缓冲、客服全程跟进为服务主线，费用透明、规则清晰、节点可验收。</p>
+    <div class="hero-meta">
+      <span>版本 <b>v2.0 · 对外宣讲版</b></span>
+      <span>货源 <b>株式会社 Trust（大阪）</b></span>
+      <span>清单 <b>152 个 SKU / 12,242 件</b></span>
+      <span>定位 <b>品牌库存分销 · 全链路服务</b></span>
+    </div>
+    <div class="conclusion">
+      <div class="lab">CORE JUDGEMENT</div>
+      <p>业务采用「<strong>日本侧管供给与履约、中国侧管交易与增长</strong>」的双区协同模式。中国侧完成选品定款、商品上架与客服服务，日本侧依托 Trust 的品牌库存与批发能力完成整箱采购、复检与出仓，物流履约中心负责转运清关与国内配送。全链路以 <strong>10 步标准流程</strong>为骨架、<strong>60 天免费仓储</strong>为履约缓冲、<strong>客服全程跟进</strong>为服务主线，费用透明、规则清晰、节点可验收。</p>
+    </div>
   </div>
 </div>
+
 <div class="wrap">
   <aside class="side">
     <div class="side-title">目录 / CONTENTS</div>
-    <button class="nav-item active" data-tab="p1"><span class="num">01</span>项目定位</button>
-<button class="nav-item" data-tab="p2"><span class="num">02</span>货源方画像</button>
-<button class="nav-item" data-tab="p3"><span class="num">03</span>清单数据洞察</button>
-<button class="nav-item" data-tab="p4"><span class="num">04</span>合规分级</button>
-<button class="nav-item" data-tab="p5"><span class="num">05</span>选品梯队</button>
-<button class="nav-item" data-tab="p6"><span class="num">06</span>资金与成本</button>
-<button class="nav-item" data-tab="p7"><span class="num">07</span>全链路流程</button>
-<button class="nav-item" data-tab="p8"><span class="num">08</span>落地与协同</button>
-    <div class="side-foot"><b>数据基准</b><br>152 SKU · 12,242 件<br>¥3,411,566 JPY<br>≈ ¥143,061 CNY<br>汇率 1 JPY = 0.041934 CNY<br><br><b>提示</b><br>带「复制」按钮的区块可直接取用；页面支持浏览器打印为 PDF。</div>
+
+    <button class="nav-item active" data-tab="t1"><span class="num">01</span>项目概览</button>
+    <button class="nav-item" data-tab="t2"><span class="num">02</span>业务模式</button>
+    <button class="nav-item" data-tab="t3"><span class="num">03</span>服务流程</button>
+    <button class="nav-item" data-tab="t4"><span class="num">04</span>服务保障</button>
+    <button class="nav-item" data-tab="t5"><span class="num">05</span>费用与规则</button>
+    <button class="nav-item" data-tab="t6"><span class="num">06</span>合作赋能</button>
+
+    <div class="side-foot">
+      <b>使用说明</b><br>
+      · 切换模块查看完整内容<br>
+      · 带复制按钮的区块可一键取用<br>
+      · 支持浏览器打印为 PDF 宣讲册
+    </div>
   </aside>
   <main class="main">
-    
-<section class="panel active" id="p1">
-  <div class="sec"><div class="sec-head"><h2>项目定位</h2><span class="en">Positioning</span><span class="tag gold">先看结论</span></div>
-    <div class="kpis"><div class="kpi"><div class="v">152<em></em></div><div class="l">有效 SKU</div></div>
-<div class="kpi"><div class="v">12,242<em>件</em></div><div class="l">全量件数</div></div>
-<div class="kpi"><div class="v">¥14.3<em>万</em></div><div class="l">全量货值</div></div>
-<div class="kpi"><div class="v">69.1<em>%</em></div><div class="l">美妆护肤占比</div></div>
-<div class="kpi"><div class="v">10.4<em>%</em></div><div class="l">中位折扣率</div></div>
-<div class="kpi"><div class="v">¥5,102<em></em></div><div class="l">首批建议货值 (CNY)</div></div></div>
-    <div class="alert gold"><div class="a-t">◆ 一句话结论</div>
-      这份清单能不能做，<strong>不取决于折扣有多低，而取决于三件事：合规路径、价格锚点是否真实、整箱动销速度</strong>。
-      全量货值 64.8% 压在美妆护肤，箱额 TOP8 中又集中了 IP 周边、白牌美容液与随机混装贴纸 —— <strong>金额最大的那批，恰恰是合规风险最高的那批</strong>。
-      因此本方案明确否定「全量铺货」，改为<strong>三级合规分层 → 小批量验证 → 数据化补货</strong>：
-      首批仅取 9 个低风险 SKU 各 1 箱，货值约 <strong>¥5,102 CNY</strong>（占全量 3.6%），
-      先把「到岸成本 — 上架合规 — 动销速度」三段跑通，再谈放量。
-    </div>
-    <div class="grid3" style="margin-bottom:16px">
-      <div class="mini-card"><div class="m-t">① B2B 货源接入</div><div class="m-d">以株式会社Trust 的库存买取 / 批发能力为供给端，拿月度特价清单、箱规与批次信息，建立可复核的商品主数据。</div></div>
-      <div class="mini-card"><div class="m-t">② 自营授权店铺分销</div><div class="m-d">货权进入境内后，由自营授权店铺承接闲鱼上架、定价、客服与售后；分销伙伴按统一货盘与价格体系出货。</div></div>
-      <div class="mini-card"><div class="m-t">③ API 数据化补货</div><div class="m-d">清单解析、合规打标、库存同步、动销看板、补货触发全部系统化，人工只处理资质核验与实物作业。</div></div>
-    </div>
-    <div class="card"><h3>与 eco-ring 二手代购的本质差异（不可套用同一套流程）</h3>
-      <div class="tbl-wrap"><table class="compact diff"><thead><tr><th>对比维度</th><th>eco-ring 二手中古代购（已发布方案）</th><th>Trust 特价库存（本方案）</th></tr></thead><tbody><tr><td>货品性质</td><td>二手中古单品，一件一物、非标、带成色差异</td><td>全新品牌库存 / 尾货，标品带 JAN，整箱同质</td></tr><tr><td>订货单位</td><td>按买家订单逐件采购</td><td>按箱起订（12–800 件/箱），不支持拆零</td></tr><tr><td>库存模型</td><td><span class="yes">订单驱动 · 近似零库存</span></td><td><span class="neg">库存驱动 · 先买后卖，压货在前</span></td></tr><tr><td>资金占用</td><td>买家付款后采购，现金流为正</td><td>货款前置，回本依赖动销速度</td></tr><tr><td>定价依据</td><td>中古行情 + 成色 + 稀缺度</td><td>国内同款电商价 + 闲鱼在售价 + 到岸成本</td></tr><tr><td>合规主体</td><td>个人闲置 / 代购服务，行邮口径</td><td><span class="no">经营性商品销售，须走一般贸易或跨境零售进口</span></td></tr><tr><td>履约重点</td><td>拍前确认、到仓复检、成色争议</td><td>批次一致性、中文标签、保质期、授权链</td></tr><tr><td>增长逻辑</td><td>扩店铺数 × 扩选品宽度</td><td>扩动销率 × 扩补货频次 × 扩分销渠道</td></tr><tr><td>核心风险</td><td>成色纠纷、物流破损、售后</td><td>滞销积压、合规下架、价格锚点失真</td></tr></tbody></table></div>
-      <p class="muted" style="margin-top:10px">两套业务在<strong>库存模型、合规主体、定价逻辑</strong>上完全不同。沿用「接单 → 日本采购 → 直发买家」的代购链路，会把库存风险与经营合规风险同时放大。</p>
-    </div>
-    <div class="card"><h3>三条铁律</h3>
-      <div class="gate">
-        <div class="g"><div class="gt">不买「定価」</div><div class="gd2">清单「参考/定価」是供货商标注的建议零售价，不是市场成交价。0.04 折不等于 96% 毛利，定价必须以国内同款实售价为锚。</div></div>
-        <div class="g"><div class="gt">不裸卖化妆品</div><div class="gd2">进口化妆品、医薬部外品、防晒美白类在闲鱼以经营性方式销售，需先确定一般贸易或跨境电商零售进口路径与中文标签方案。</div></div>
-        <div class="g"><div class="gt">不整箱赌单品</div><div class="gd2">任何 SKU 首单只下 1 箱，用 21 天动销率决定是否补货；箱规 720–800 件的贴纸类必须按组合装拆零设计。</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p2">
-  <div class="sec"><div class="sec-head"><h2>货源方画像</h2><span class="en">Supplier Profile</span><span class="tag green">公开信息</span></div>
-    <div class="card"><h3>株式会社 Trust 公司画像</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>项目</th><th>内容</th></tr></thead><tbody><tr><td style="width:150px;font-weight:700;color:var(--navy)">公司名称</td><td>株式会社 Trust（TRUST GROUP）</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">对外定位</td><td>在庫買取・在庫処分（库存收购与库存处置），「卖手与买手之间的桥梁」</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">所在地</td><td>〒579-8063　大阪府東大阪市横小路町 4 丁目 3-30</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">设立 / 资本金</td><td>2013 年 8 月 8 日 ／ 4,900 万日元</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">代表取締役</td><td>多川 一馬</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">员工规模</td><td>130 名（含兼职）</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">事业内容</td><td>在庫買取事業／卸売事業／小売事業／1 坪フランチャイズ事業</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">关联公司</td><td>株式会社 Dream market 大阪・東京；2025 年 5 月直营 Dream market 达 32 店铺</td></tr><tr><td style="width:150px;font-weight:700;color:var(--navy)">资质</td><td>古物商许可　大阪府公安委員会 第 62228R076442 号</td></tr></tbody></table></div>
-      <p class="muted" style="margin-top:10px">依据货源方官网公开的公司概要整理；须与名古屋同名二手车出口企业 Trust Co., Ltd. 区分，二者无关联。</p>
-    </div>
-    <div class="card"><h3>供给能力 → 对我们的意义</h3>
-      <div class="grid2">
-        <div class="mini-card"><div class="m-t">库存回收网络</div><div class="m-d">「在庫買取」意味着上游是品牌方 / 渠道商的尾货与过剩库存，<strong>批次性、非连续供应</strong>是常态。因此不能按「长期稳定标品」做常销链接，应按<strong>批次货盘</strong>运营，卖完即下架。</div></div>
-        <div class="mini-card"><div class="m-t">批发 + 自有零售双通道</div><div class="m-d">对方同时做卸売与 32 家直营店零售，说明<strong>同一批货可能有多个出口</strong>。需争取价格与锁货优先级，并接受清单价格随在库变动。</div></div>
-        <div class="mini-card"><div class="m-t">月度特价清单机制</div><div class="m-d">清单以 PDF 月度发放、按箱报价、含日本国内运费。这套机制<strong>天然适合 API 化</strong>：清单解析 → SKU 主数据 → 合规打标 → 上架模板，可做到清单到店 T+1。</div></div>
-        <div class="mini-card"><div class="m-t">古物商许可的边界</div><div class="m-d">古物商许可是日本国内二手流通资质，<strong>不等于中国进口合规资质</strong>。全新化妆品、食品、IP 商品在中国销售的准入文件仍需单独准备，不能以此替代。</div></div>
-      </div>
-    </div>
-    <div class="card"><h3>清单能说明什么、不能说明什么</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>判定</th><th>说明</th></tr></thead><tbody><tr><td><span class="pill g">能说明</span></td><td>供货方具备稳定的品牌库存回收与批发能力；清单为月度更新的特价在库；标注「送料込み価格」即<strong>含日本国内运费</strong>。</td></tr><tr><td><span class="pill g">能说明</span></td><td>具备古物商许可与线下零售网络，货源流转有实体经营支撑，不是纯撮合中间商。</td></tr><tr><td><span class="pill r">不能说明</span></td><td><strong>不含国际段运费、保险、报关、进口税费</strong>，清单价格只是日本境内交货成本，不等于到岸成本。</td></tr><tr><td><span class="pill r">不能说明</span></td><td>不含商品在中国的<strong>注册/备案、中文标签、授权链文件</strong>；这些需单独索取，不会随货自动提供。</td></tr><tr><td><span class="pill a">不能说明</span></td><td>不含批次保质期、生产日期、抽检报告；「参考/定価」也无第三方成交价佐证。</td></tr><tr><td><span class="pill a">待确认</span></td><td>★ 标记共 22 处但清单<strong>无图例</strong>；13 个 SKU 无 JAN、15 个为 OPEN 定价、19 个为随机混装 —— 含义均需书面确认。</td></tr></tbody></table></div>
-    </div>
-    <div class="card"><h3>向货源方索取的资料清单（可直接复制发送）</h3>
-      <div class="copy-block"><button class="copy-btn" data-copy="ask_jp">复制日文邮件</button>
-        <div class="h4">致货源方 · 资料索取邮件</div><div class="body" id="ask_jp">致 株式会社Trust ご担当者様
 
-いつもお世話になっております。11月特価品在庫価格リストの検討にあたり、
-中国向け販売（一般貿易／越境EC）の可否を判断するため、下記資料のご提供をお願いいたします。
+  <section class="panel active" id="t1">
+    <div class="sec">
+      <div class="sec-head"><h2>项目概览</h2><span class="en">Project Overview</span><span class="tag gold">对外宣讲</span></div>
 
-1. 各 SKU の正式な商品名（日本語／英語）、JAN コード、メーカー名
-2. 「参考/定価」の根拠（メーカー希望小売価格か、独自設定価格か）
-3. ★ マークの意味、並びに「OPEN」「なし（JAN）」の取扱い
-4. アソート商品の内訳比率と、箱ごとの偏り有無
-5. 製造年月・賞味期限／使用期限、残存期間の保証範囲
-6. 化粧品・医薬部外品の全成分表示、製造販売元、日本国内の届出情報
-7. キャラクター商品（ラブブ／ポケモン／プラレール等）のライセンス証明、正規品証明
-8. 輸出可否、輸出に必要な書類（インボイス／パッキングリスト／原産地証明等）
-9. 中国向け販売に関する商標・並行輸入の制約有無
-10. 箱単位の重量・外寸、パレット積み可否、日本側出荷拠点
-11. 欠品・破損・期限切れ時の返品／補填ルール
-12. 次回リスト更新頻度、価格・在庫の変動ルール、優先確保の条件
+      <div class="kpis">
+        <div class="kpi"><div class="v">152<em>个</em></div><div class="l">月度特价 SKU</div></div>
+        <div class="kpi"><div class="v">12,242<em>件</em></div><div class="l">单批全量库存</div></div>
+        <div class="kpi"><div class="v">32<em>家</em></div><div class="l">Trust 直营门店</div></div>
+        <div class="kpi"><div class="v">60<em>天</em></div><div class="l">免费仓储期</div></div>
+        <div class="kpi"><div class="v">7–15<em>天</em></div><div class="l">整体物流时效</div></div>
+        <div class="kpi"><div class="v">8<em>大</em></div><div class="l">主营类目</div></div>
+      </div>
 
-お手数ですが、まずは 1〜8 を優先してご共有いただけますと幸いです。</div></div>
-      <div class="copy-block"><button class="copy-btn" data-copy="ask_cn">复制内部清单</button>
-        <div class="h4">内部核对口径</div><div class="body" id="ask_cn">需向货源方索取的 12 项资料（按优先级）
-【P0 决定能不能做】1 商品主数据与 JAN／2 定価依据／3 ★与 OPEN 含义／4 混装配比／
-5 保质期与残存期／6 化妆品全成分与制造贩卖元／7 IP 授权与正品证明／8 出口文件与输出许可
-【P1 决定成本】9 商标与平行进口限制／10 箱重箱规与出货据点／11 破损短缺补填规则
-【P2 决定长期合作】12 清单更新频率、价格库存变动规则、优先锁货条件</div></div>
-      <div class="alert red"><div class="a-t">◆ 前置卡点</div>第 6、7、8 项未拿到书面答复前，<strong>美妆护肤 105 个 SKU 与 IP 周边 SKU 一律不下单、不上架</strong>。这不是流程繁琐，而是避免整箱货到港后无法合法销售的必要闸门。</div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p3">
-  <div class="sec"><div class="sec-head"><h2>清单数据洞察</h2><span class="en">SKU Analytics</span><span class="tag gold">152 SKU 全量结构化</span></div>
-    <div class="card"><h3>数据口径</h3>
-      <p class="lead">来源清单《11月 特価品 在庫価格リスト》共 14 页，原编号 1–155；其中 68–70 为原表跳号、153 行为换行合并项，实际有效 <strong>152 个 SKU</strong>。表头为 JAN／商品名／入数／参考定価／単価／ご注文数，清单注明「送料込み価格」（含日本国内运费）。</p>
-      <div class="br"><span>汇率 1 JPY = 0.041934 CNY</span><span>2026-11-30 央行中间价 100 JPY = 4.1934 CNY</span><span>金额口径：每 SKU 各订 1 箱</span><span>不含国际运费／税费／清关</span></div>
-    </div>
-    <div class="grid2">
-      <div class="card"><h3>品类金额结构（整箱货值 · 折合 CNY）</h3><div class="bars"><div class="bar-row"><div class="bl">美妆护肤</div><div class="bar-track"><div class="bar-fill " style="width:100%"></div></div><div class="bv">105 SKU · ¥92,682</div></div>
-<div class="bar-row"><div class="bl">文具/玩具/贴纸</div><div class="bar-track"><div class="bar-fill " style="width:28%"></div></div><div class="bv">13 SKU · ¥25,980</div></div>
-<div class="bar-row"><div class="bl">其他</div><div class="bar-track"><div class="bar-fill " style="width:8%"></div></div><div class="bv">7 SKU · ¥7,792</div></div>
-<div class="bar-row"><div class="bl">毛巾/服饰</div><div class="bar-track"><div class="bar-fill " style="width:6%"></div></div><div class="bv">5 SKU · ¥5,685</div></div>
-<div class="bar-row"><div class="bl">洗护发</div><div class="bar-track"><div class="bar-fill " style="width:4%"></div></div><div class="bv">9 SKU · ¥3,641</div></div>
-<div class="bar-row"><div class="bl">家居清洁</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">8 SKU · ¥3,229</div></div>
-<div class="bar-row"><div class="bl">口腔/剃须</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">2 SKU · ¥2,391</div></div>
-<div class="bar-row"><div class="bl">厨房/刀具</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">1 SKU · ¥901</div></div>
-<div class="bar-row"><div class="bl">健康/医药部外品</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">2 SKU · ¥760</div></div></div>
-        <p class="muted">美妆护肤 <strong>64.8% 金额</strong>，是本清单的绝对重心，也是合规压力最集中的部分。</p></div>
-      <div class="card"><h3>单价带分布（SKU 数）</h3><div class="bars"><div class="bar-row"><div class="bl">¥1–99</div><div class="bar-track"><div class="bar-fill gold" style="width:32%"></div></div><div class="bv">11 SKU</div></div>
-<div class="bar-row"><div class="bl">¥100–199</div><div class="bar-track"><div class="bar-fill gold" style="width:59%"></div></div><div class="bv">20 SKU</div></div>
-<div class="bar-row"><div class="bl">¥200–299</div><div class="bar-track"><div class="bar-fill gold" style="width:65%"></div></div><div class="bv">22 SKU</div></div>
-<div class="bar-row"><div class="bl">¥300–399</div><div class="bar-track"><div class="bar-fill gold" style="width:94%"></div></div><div class="bv">32 SKU</div></div>
-<div class="bar-row"><div class="bl">¥400–499</div><div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div><div class="bv">34 SKU</div></div>
-<div class="bar-row"><div class="bl">¥500–699</div><div class="bar-track"><div class="bar-fill gold" style="width:71%"></div></div><div class="bv">24 SKU</div></div>
-<div class="bar-row"><div class="bl">¥700–999</div><div class="bar-track"><div class="bar-fill gold" style="width:18%"></div></div><div class="bv">6 SKU</div></div>
-<div class="bar-row"><div class="bl">¥1,000+</div><div class="bar-track"><div class="bar-fill gold" style="width:9%"></div></div><div class="bv">3 SKU</div></div></div>
-        <p class="muted">单价中位 ¥399、均值 ¥402.9；¥300–699 区间占 <strong>90 个 SKU</strong>，是主力价格带。</p></div>
-    </div>
-    <div class="grid2">
-      <div class="card"><h3>件数结构（按品类）</h3><div class="bars"><div class="bar-row"><div class="bl">美妆护肤</div><div class="bar-track"><div class="bar-fill green" style="width:100%"></div></div><div class="bv">5,430 件</div></div>
-<div class="bar-row"><div class="bl">文具/玩具/贴纸</div><div class="bar-track"><div class="bar-fill green" style="width:86%"></div></div><div class="bv">4,664 件</div></div>
-<div class="bar-row"><div class="bl">其他</div><div class="bar-track"><div class="bar-fill green" style="width:12%"></div></div><div class="bv">660 件</div></div>
-<div class="bar-row"><div class="bl">毛巾/服饰</div><div class="bar-track"><div class="bar-fill green" style="width:8%"></div></div><div class="bv">424 件</div></div>
-<div class="bar-row"><div class="bl">家居清洁</div><div class="bar-track"><div class="bar-fill green" style="width:8%"></div></div><div class="bv">448 件</div></div>
-<div class="bar-row"><div class="bl">洗护发</div><div class="bar-track"><div class="bar-fill green" style="width:4%"></div></div><div class="bv">202 件</div></div></div>
-        <p class="muted">文具/玩具/贴纸仅 13 个 SKU，却占 <strong>38.1% 件数</strong> —— 箱规极大（最高 800 件/箱），必须靠组合装与拆零动销。</p></div>
-      <div class="card"><h3>关键指标速览</h3>
-        <div class="tbl-wrap"><table class="compact"><thead><tr><th>指标</th><th>数值</th><th>业务含义</th></tr></thead><tbody><tr><td>单价区间</td><td class="c"><strong>¥35 – ¥1,099</strong></td><td>覆盖引流款到中高价款</td></tr><tr><td>折扣中位数</td><td class="c"><strong>10.4%</strong></td><td>62 个 ≤1 折、86 个 ≤2 折</td></tr><tr><td>箱规区间</td><td class="c"><strong>12 – 800 件</strong></td><td>中位 48 件，离散度极大</td></tr><tr><td>全量货值</td><td class="c"><strong>¥3,411,566 JPY</strong></td><td>≈ ¥143,061 CNY</td></tr><tr><td>全量件数</td><td class="c"><strong>12,242 件</strong></td><td>一次性吃下需 12,242 次动销</td></tr></tbody></table></div>
-      </div>
-    </div>
-    <div class="card"><h3>品类资金分布（每 SKU 各 1 箱）</h3>
-      <div class="tbl-wrap"><table class="compact num"><thead><tr><th>品类</th><th>SKU 数</th><th>件数</th><th>货值 JPY</th><th>折合 CNY</th><th>金额占比</th></tr></thead><tbody><tr><td>美妆护肤</td><td class="c num">105</td><td class="c num">5,430</td><td class="c num">¥2,210,190</td><td class="c num">¥92,682</td><td class="c num"><strong>64.8%</strong></td></tr><tr><td>文具/玩具/贴纸</td><td class="c num">13</td><td class="c num">4,664</td><td class="c num">¥619,536</td><td class="c num">¥25,980</td><td class="c num"><strong>18.2%</strong></td></tr><tr><td>其他</td><td class="c num">7</td><td class="c num">660</td><td class="c num">¥185,820</td><td class="c num">¥7,792</td><td class="c num"><strong>5.4%</strong></td></tr><tr><td>毛巾/服饰</td><td class="c num">5</td><td class="c num">424</td><td class="c num">¥135,576</td><td class="c num">¥5,685</td><td class="c num"><strong>4.0%</strong></td></tr><tr><td>洗护发</td><td class="c num">9</td><td class="c num">202</td><td class="c num">¥86,822</td><td class="c num">¥3,641</td><td class="c num"><strong>2.5%</strong></td></tr><tr><td>家居清洁</td><td class="c num">8</td><td class="c num">448</td><td class="c num">¥76,992</td><td class="c num">¥3,229</td><td class="c num"><strong>2.3%</strong></td></tr><tr><td>口腔/剃须</td><td class="c num">2</td><td class="c num">132</td><td class="c num">¥57,024</td><td class="c num">¥2,391</td><td class="c num"><strong>1.7%</strong></td></tr><tr><td>厨房/刀具</td><td class="c num">1</td><td class="c num">108</td><td class="c num">¥21,492</td><td class="c num">¥901</td><td class="c num"><strong>0.6%</strong></td></tr><tr><td>健康/医药部外品</td><td class="c num">2</td><td class="c num">174</td><td class="c num">¥18,114</td><td class="c num">¥760</td><td class="c num"><strong>0.5%</strong></td></tr><tr class="grp"><td>合计</td><td class="c">152</td><td class="c">12,242</td><td class="c">¥3,411,566</td><td class="c">¥143,061</td><td class="c">100%</td></tr></tbody></table></div>
-    </div>
-    <div class="card"><h3>⚠ 折扣陷阱：0.04 折不等于 96% 毛利</h3>
-      <div class="alert amber"><div class="a-t">◆ 定价锚点必须重建</div>
-        折扣最低的 TOP 商品几乎全部是<strong>「定価 ¥10,000–20,000、単価 ¥399–799」的白牌 / 院线美容液</strong>（LUANGE PERFECT、エクソソーム、NMN PDRN 等）。这类「参考定価」是供货商标注的建议零售价，<strong>不是公开市场的真实成交价</strong>，且多为无国内认知度的新品牌。以定価为锚去设定闲鱼售价，会直接导致定价虚高、零动销、整箱滞销。
-        <br>正确做法：以<strong>国内电商同款 / 同类目实售价</strong>为上限，以<strong>到岸成本 × (1+目标毛利)</strong>为下限，两者之间才有有效定价空间；若上限低于下限，该 SKU 直接淘汰。
-      </div>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>No</th><th>商品（原文节选）</th><th>参考定価</th><th>単価</th><th>折扣</th><th>风险标记</th></tr></thead><tbody><tr><td class="c">37</td><td>ドクターヘアミカ　薬用ヘアローション100ml(医薬部外品)</td><td class="c num">¥9,800</td><td class="c num">¥249</td><td class="c num"><strong>2.5%</strong></td><td><span class="pill r">特殊监管</span></td></tr><tr><td class="c">51</td><td>TERNARY カラーチェンジファンデーション</td><td class="c num">¥5,800</td><td class="c num">¥199</td><td class="c num"><strong>3.4%</strong></td><td><span class="pill a">★ 待确认</span></td></tr><tr><td class="c">26</td><td>G-Carariru ﾍｱｶﾗｰﾄﾘｰﾄﾒﾝﾄ(BROWN)150g</td><td class="c num">¥8,500</td><td class="c num">¥299</td><td class="c num"><strong>3.5%</strong></td><td><span class="pill g">常规</span></td></tr><tr><td class="c">97</td><td>エクソソームオールインワンジェル</td><td class="c num">¥12,000</td><td class="c num">¥429</td><td class="c num"><strong>3.6%</strong></td><td><span class="pill g">常规</span></td></tr><tr><td class="c">98</td><td>マイクロニードルオールインワンジェル</td><td class="c num">¥12,000</td><td class="c num">¥429</td><td class="c num"><strong>3.6%</strong></td><td><span class="pill g">常规</span></td></tr><tr><td class="c">84</td><td>LUANGE PERFECT 　G　保湿クリーム　30g　ブラックパール</td><td class="c num">¥20,000</td><td class="c num">¥799</td><td class="c num"><strong>4.0%</strong></td><td><span class="pill g">常规</span></td></tr><tr><td class="c">140</td><td>NMN PDRNスポットセラム　30ml</td><td class="c num">¥10,000</td><td class="c num">¥399</td><td class="c num"><strong>4.0%</strong></td><td><span class="pill g">常规</span></td></tr><tr><td class="c">142</td><td>ターンオーバーREGENATION美容液</td><td class="c num">¥10,000</td><td class="c num">¥399</td><td class="c num"><strong>4.0%</strong></td><td><span class="pill g">常规</span></td></tr></tbody></table></div>
-    </div>
-    <div class="card"><h3>⚠ 箱额 TOP8：金额最大的恰好风险最高</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>No</th><th>商品（原文节选）</th><th>入数</th><th>単価</th><th>整箱 JPY</th><th>折合 CNY</th><th>风险标记</th></tr></thead><tbody><tr><td class="c">144</td><td>TR-12　アニマルおしりシール　8種</td><td class="c num">800</td><td class="c num">¥99</td><td class="c num"><strong>¥79,200</strong></td><td class="c num">¥3,321</td><td><span class="pill a">随机混装</span> <span class="pill a">无 JAN</span></td></tr><tr><td class="c">145</td><td>TR-15　クリスタルシール 12種</td><td class="c num">720</td><td class="c num">¥109</td><td class="c num"><strong>¥78,480</strong></td><td class="c num">¥3,291</td><td><span class="pill a">随机混装</span></td></tr><tr><td class="c">152</td><td>ラブブ シール帳 A7サイズ 4種アソート</td><td class="c num">192</td><td class="c num">¥399</td><td class="c num"><strong>¥76,608</strong></td><td class="c num">¥3,212</td><td><span class="pill r">IP 授权</span> <span class="pill a">随机混装</span></td></tr><tr><td class="c">143</td><td>TR-11　動物おしりシール　6種</td><td class="c num">720</td><td class="c num">¥99</td><td class="c num"><strong>¥71,280</strong></td><td class="c num">¥2,989</td><td><span class="pill a">随机混装</span> <span class="pill a">无 JAN</span></td></tr><tr><td class="c">82</td><td>LUANGE PERFECT 　GR　まつげ美容液8ｍｌ</td><td class="c num">144</td><td class="c num">¥439</td><td class="c num"><strong>¥63,216</strong></td><td class="c num">¥2,651</td><td><span class="pill g">常规</span></td></tr><tr><td class="c">66</td><td>4589581116806など ポケモンマスコット付き リップクリーム 4種アソート</td><td class="c num">180</td><td class="c num">¥339</td><td class="c num"><strong>¥61,020</strong></td><td class="c num">¥2,559</td><td><span class="pill r">IP 授权</span> <span class="pill a">随机混装</span> <span class="pill a">无 JAN</span> <span class="pill a">★ 待确认</span></td></tr><tr><td class="c">67</td><td>4589581116851など ポケモンマスコット付き ハンドクリーム 4種アソート</td><td class="c num">180</td><td class="c num">¥339</td><td class="c num"><strong>¥61,020</strong></td><td class="c num">¥2,559</td><td><span class="pill r">IP 授权</span> <span class="pill a">随机混装</span> <span class="pill a">无 JAN</span> <span class="pill a">★ 待确认</span></td></tr><tr><td class="c">151</td><td>アニマル シール帳 A7サイズ 4種アソート</td><td class="c num">192</td><td class="c num">¥299</td><td class="c num"><strong>¥57,408</strong></td><td class="c num">¥2,407</td><td><span class="pill a">随机混装</span></td></tr></tbody></table></div>
-      <p class="muted" style="margin-top:10px">TOP4 全部为贴纸类，其中 <strong>1 项为 ラブブ（Labubu）IP 周边</strong>；第 5–7 项为睫毛美容液与 <strong>ポケモン 联名</strong>化妆品。这 8 项合计约 ¥22,990 CNY，占全量 16.1%，但<strong>没有一项属于可无条件下单的低风险品</strong>。</p>
-    </div>
-    <div class="card"><h3>数据质量标记（须书面确认后才能进主数据）</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>标记</th><th>命中 SKU</th><th>对业务的影响</th><th>优先级</th></tr></thead><tbody><tr><td><strong>无 JAN 码</strong></td><td class="c num">13</td><td>无法建立标准商品主数据、无法做平台同款比价、无法生成规范上架标题</td><td class="c"><span class="pill r">P0</span></td></tr><tr><td><strong>OPEN 定价</strong></td><td class="c num">15</td><td>缺参考定価，无法计算折扣，也无法判断是否为真实尾货价</td><td class="c"><span class="pill r">P0</span></td></tr><tr><td><strong>随机混装 / 多种ｱｿｰﾄ</strong></td><td class="c num">19</td><td>箱内款式比例不明，无法承诺买家具体款式，售后争议高</td><td class="c"><span class="pill r">P0</span></td></tr><tr><td><strong>★ 标记（无图例）</strong></td><td class="c num">22</td><td>含义完全未知，可能是推荐品、也可能限定条件，须书面确认</td><td class="c"><span class="pill r">P0</span></td></tr><tr><td><strong>带日期 / 保质期标注</strong></td><td class="c num">7</td><td>残存期直接影响可售窗口，跨境物流时间必须倒推</td><td class="c"><span class="pill a">P1</span></td></tr><tr><td><strong>参考定価 ≥ ¥10,000</strong></td><td class="c num">—</td><td>高度集中于白牌美容液，标价虚高概率高，禁止作为定价锚</td><td class="c"><span class="pill a">P1</span></td></tr></tbody></table></div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p4">
-  <div class="sec"><div class="sec-head"><h2>合规分级</h2><span class="en">Compliance Gating</span><span class="tag green">决定项目可行性</span></div>
-    <div class="alert red"><div class="a-t">◆ 最重要的一条结论：两条「轻路径」在法规上是堵死的</div>
-      很多团队会默认「走跨境零售进口或个人邮包，就能绕过化妆品备案与中文标签」。但按现行规定，<strong>跨境电商零售进口商品仅限消费者个人自用、不得再次销售</strong>；个人邮递物品也必须以<strong>自用、合理数量</strong>为限，整箱同质商品明显不属于此列。
-      因此，<strong>Trust 这种整箱 B2B 尾货若目的地是闲鱼经营性销售，唯一合规路径是「一般贸易货物报关」</strong>。这不是成本偏好问题，而是路径合法性问题 —— 它直接决定了本清单 105 个美妆 SKU 不能作为首发主力。
-    </div>
-    <div class="card"><h3>三条进口通道对照</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>通道</th><th>监管与税收口径</th><th>能否用于进货转卖</th><th>判断</th></tr></thead><tbody><tr><td><strong>一般贸易货物报关</strong></td><td>整箱 B2B 进口，按货物缴纳关税 / 进口增值税 / 消费税；化妆品须完成 NMPA 注册（特殊化妆品）或备案（普通化妆品）、加贴中文标签；食品需进口商备案；IP 商品需授权链。</td><td class="c"><span class="pill g">唯一可行</span></td><td>成本高、周期长，但货权清晰、可合法在境内二次销售</td></tr><tr><td><strong>跨境电商零售进口 9610 / 1210</strong></td><td>按<strong>个人自用进境物品</strong>监管；单次限值 5,000 元、年度 26,000 元；限值内关税暂设 0%、进口环节增值税与消费税按法定应纳税额 70% 征收；正面清单内商品暂不执行首次进口许可 / 注册 / 备案要求，但须三单对碰、风险告知与中文电子标签。</td><td class="c"><span class="pill r">不可行</span></td><td><strong>消费者购买的商品仅限个人自用，不得再次销售</strong>；且需真实消费者订单，无法满足整箱进货转卖</td></tr><tr><td><strong>个人邮递物品（行邮）</strong></td><td>以<strong>自用、合理数量</strong>为限；个人寄自境外的进境物品每次限值 2,000 元；应征进口税税额 ≤50 元免征；超限值应退运或按货物报关。</td><td class="c"><span class="pill r">不可行</span></td><td>本质为个人物品通道，整箱同质商品明显超出「自用合理数量」，按经营性进货使用即属规避货物报关</td></tr></tbody></table></div>
-      <p class="muted" style="margin-top:10px">海关口径依据：海关总署公告 2010 年第 43 号、2024 年第 175 / 176 号公告，财关税〔2018〕49 号、商财发〔2018〕486 号及海关跨境电商零售进口消费者指引。<strong>具体执行以主管部门与现场海关、报关行最新复核结论为准。</strong></p>
-    </div>
-    <div class="card"><h3>A / B / C / D 四级分层</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>级别</th><th>判定</th><th>范围定义</th><th>典型商品</th><th>准入动作</th></tr></thead><tbody><tr><td class="c"><span class="pill g">A</span></td><td><strong>可优先测试</strong></td><td>非化妆品、非食品、非 IP、非限售；有 JAN、非随机混装、无 ★ 未决标记</td><td>毛巾 / 服饰、普通文具贴纸（非 IP）、家居杂货、厨房用品</td><td>仍须按货物报关并满足中文标签等境内销售要求；完成归类确认后可直接进首单</td></tr><tr><td class="c"><span class="pill b">B</span></td><td><strong>资料齐备后可做</strong></td><td>有明确国内同款价格锚点的国际品牌日化 / 洗护 / 清洁用品</td><td>パンテーン、ファブリーズ、JOY、BIODERMA 等</td><td>需先确认中国境内产品属性归类（化妆品 / 洗涤剂 / 消毒产品）及对应标签、备案要求，再进小批量</td></tr><tr><td class="c"><span class="pill a">C</span></td><td><strong>暂缓 / 需专项资质</strong></td><td>化妆品白牌与院线美容液、防晒美白类、医薬部外品、染发类、带保质期食品饮品</td><td>LUANGE PERFECT、エクソソーム、NMN PDRN、SPF50+、チョコラBB</td><td>一般贸易下需逐个完成注册 / 备案与中文标签，105 个美妆 SKU 逐项办理不经济；建议整体后置</td></tr><tr><td class="c"><span class="pill r">D</span></td><td><strong>不建议上架</strong></td><td>IP 角色周边、平台限售品、无 JAN、OPEN 定价、随机混装、★ 未决</td><td>ラブブ / ポケモン / プラレール / 三徳包丁 / 19 项混装</td><td>IP 授权链无法闭环即有侵权下架与处罚风险；刀具属平台限售；信息不全无法生成合规商品发布</td></tr></tbody></table></div>
-      <div class="alert amber" style="margin-top:12px"><div class="a-t">◆ 为什么「折扣最低」反而进不了首发</div>
-        折扣最低的 62 个 SKU 集中在白牌 / 院线美容液，属 C 级；金额 TOP 的贴纸类多为随机混装、OPEN 定价或无 JAN，部分还含 IP 元素，属 D 级。<strong>价格优势与合规难度在本清单里高度正相关</strong>，因此选品顺序必须是「先合规分级、再看毛利」，不能倒过来。
-      </div>
-    </div>
-    <div class="card"><h3>分级判定 SOP（每个 SKU 必须走完）</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>步骤</th><th>判定内容</th></tr></thead><tbody><tr><td class="c"><strong>① 产品属性归类</strong></td><td>按中国法规判定：化妆品 / 特殊化妆品 / 医薬部外品 / 食品 / 消毒产品 / 普通日用品 / 平台限售品</td></tr><tr><td class="c"><strong>② 进口路径判定</strong></td><td>整箱经营性进货 → 一般贸易；逐项列出报关要素、税率、所需许可与标签要求</td></tr><tr><td class="c"><strong>③ 主体与文件核验</strong></td><td>进口商资质、中文标签样张、成分 / 全成分、生产日期与保质期、原产地、授权链</td></tr><tr><td class="c"><strong>④ 平台发布合规</strong></td><td>闲鱼商品类目、标题与描述用语、是否可宣称功效、图片与中文标签展示、售后承诺</td></tr><tr><td class="c"><strong>⑤ 分级落库</strong></td><td>A/B/C/D 打标写入商品主数据；未打标 SKU 由系统硬拦截，不得生成上架任务</td></tr></tbody></table></div>
-    </div>
-    <div class="grid2">
-      <div class="card"><h3>闲鱼平台侧红线</h3>
-        <ul class="check">
-          <li><strong>不得借「闲置」名义规避经营者责任</strong>：批量、连续、同质化销售构成经营性行为，须承担《产品质量法》《消费者权益保护法》《电子商务法》项下的经营者义务。</li>
-          <li><strong>无中文标签进口化妆品、无注册 / 备案特殊化妆品</strong>存在监管与平台处置风险。</li>
-          <li><strong>功效宣称禁用词</strong>：美白、祛斑、防晒、生发、医薬等表述须与实际注册 / 备案资质一致，不得超范围宣称。</li>
-          <li><strong>IP 周边</strong>：无完整授权链不得上架；仿品、擅自使用角色形象可能触发知识产权投诉与处罚。</li>
-          <li><strong>刀具等平台限售类目</strong>：需遵守类目准入与发布规范，本清单「三徳包丁」直接排除。</li>
-          <li><strong>随机混装</strong>：不得在标题 / 描述中承诺具体款式，须明示随机并约定售后口径。</li>
-        </ul>
-      </div>
-      <div class="card"><h3>需补齐的合规能力</h3>
+      <div class="card">
+        <h3>我们做什么</h3>
+        <p class="lead">以日本 <b>株式会社 Trust</b> 的月度特价库存清单为供给基础，通过中国侧的商品选品、上架运营与客服服务，把日本品牌库存好物带到闲鱼消费者手中。Trust 创立于 2013 年，位于大阪府东大阪市，资本金 4,900 万日元，团队 130 名，长期专注库存收购与库存处置，是连接品牌渠道与销售终端的桥梁；旗下 Dream market 直营门店已达 32 家，并持有古物商许可。</p>
         <div class="grid2">
-          <div class="mini-card"><div class="m-t">进口主体</div><div class="m-d">具备进出口经营权与相应进口商备案的经营主体，作为报关与货权承接方。</div></div>
-          <div class="mini-card"><div class="m-t">合规审核岗</div><div class="m-d">逐 SKU 判定产品属性与标签，维护 A/B/C/D 分级主数据，拥有一票否决权。</div></div>
-          <div class="mini-card"><div class="m-t">报关与货代</div><div class="m-d">提供 HS 归类、税率测算、单证清单、国际段与清关时效，输出真实到岸成本。</div></div>
-          <div class="mini-card"><div class="m-t">标签与仓内作业</div><div class="m-d">中文标签加贴、批次登记、保质期管理、组合装拆零与二次包装。</div></div>
+          <div class="mini-card">
+            <div class="m-t">🇯🇵 货源端：批次清晰、价格透明</div>
+            <div class="m-d">Trust 以库存买取与批发为主业，清单按月更新、按箱报价、日本境内运费内含。商品为全新品牌库存与尾货，带 JAN 编码、箱规与参考价，避免 C2C 平台常见的卖家取消与货不对板问题。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">🇨🇳 交易端：运营、服务、复购</div>
+            <div class="m-d">中国侧负责选品定款、定价上架、内容素材、客服接单与售后维护，把日本供给转化为闲鱼站内可成交、可复购的商品与服务体验。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>四大核心价值</h3>
+        <div class="grid2">
+          <div class="mini-card"><div class="m-t">① 货源规模化</div><div class="m-d">月度清单覆盖 152 个 SKU、12,242 件全新品牌商品，箱规 12–800 件可选，选品池持续更新，不依赖单一卖家。</div></div>
+          <div class="mini-card"><div class="m-t">② 品质可核验</div><div class="m-d">到仓按批次核对数量、包装与保质期，拍照留档；日期标注与随机混装商品如实说明，异常当日回传。</div></div>
+          <div class="mini-card"><div class="m-t">③ 履约有缓冲</div><div class="m-d">日本仓 60 天免费仓储，支持到仓直发与到仓囤货两种模式，合单分摊国际运费，降低单件物流成本。</div></div>
+          <div class="mini-card"><div class="m-t">④ 服务贯穿全程</div><div class="m-d">售前问答、订单节点触达、运费结算、清关提醒、签收售后，客服全流程跟进，异常当日回传。</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>全链路鸟瞰（10 步 · 按序号顺序阅读）</h3>
+        <div class="flow">
+<div class="fnode hl"><div class="seq">1</div><div class="ic">🔍</div><div class="t">选品定款</div><div class="d">月度清单 · 批量筛选</div><span class="api full">API 可对接</span></div>
+<div class="fnode hl"><div class="seq">2</div><div class="ic">📝</div><div class="t">商品上架</div><div class="d">标题主图 · 定价发布</div><span class="api full">API 可对接</span></div>
+<div class="fnode svc"><div class="seq">3</div><div class="ic">💬</div><div class="t">客服接单</div><div class="d">售前答疑 · 下单引导</div><span class="api part">部分 API</span></div>
+<div class="fnode "><div class="seq">4</div><div class="ic">🛍️</div><div class="t">日本采购</div><div class="d">整箱下单 · 批次采购</div><span class="api part">部分 API</span></div>
+<div class="fnode "><div class="seq">5</div><div class="ic">🏭</div><div class="t">到仓复检</div><div class="d">批次核对 · 拍照留档</div><span class="api part">部分 API</span></div>
+<div class="fnode svc"><div class="seq">6</div><div class="ic">💰</div><div class="t">运费结算</div><div class="d">实重补差 · 合单加固</div><span class="api part">部分 API</span></div>
+<div class="fnode "><div class="seq">7</div><div class="ic">📦</div><div class="t">拆零打包</div><div class="d">组合装 · 加固发货</div><span class="api part">部分 API</span></div>
+<div class="fnode "><div class="seq">8</div><div class="ic">🛃</div><div class="t">转运清关</div><div class="d">申报查验 · 税费处理</div><span class="api part">部分 API</span></div>
+<div class="fnode "><div class="seq">9</div><div class="ic">🚚</div><div class="t">国内配送</div><div class="d">单号回传 · 节点触达</div><span class="api full">API 可对接</span></div>
+<div class="fnode svc"><div class="seq">10</div><div class="ic">✅</div><div class="t">签收售后</div><div class="d">异议处理 · 评价维护</div><span class="api part">部分 API</span></div>
+        </div>
+        <div class="legend">
+          <span><i style="background:var(--gold)"></i>金色＝中国侧选品上架环节</span>
+          <span><i style="background:var(--green)"></i>绿色＝客服服务关键触点</span>
+          <span><i class="api full" style="background:var(--green-bg);border:1px solid var(--green-line)"></i>API 可对接＝主流程可系统化自动完成</span>
+          <span><i class="api part" style="background:var(--amber-bg);border:1px solid var(--amber-line)"></i>部分 API＝数据自动流转 + 人工确认/作业</span>
+        </div>
+        <div class="alert blue" style="margin-top:12px">
+          <div class="a-t">🔌 数字化覆盖判断</div>
+          月度清单解析、选品数据同步、商品上下架与价格库存、订单支付与物流单号回传、异常单告警、售后状态同步，均可由系统接口自动完成；整箱采购、到仓复检、拆零组包、打包加固、清关查验与客服沟通保留人工环节，系统承担数据流转与状态同步。
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>主营类目与合作对象</h3>
+        <div class="br">
+          <span>美妆护肤</span><span>洗护发</span><span>家居清洁</span><span>毛巾 / 服饰</span>
+          <span>文具 / 贴纸</span><span>口腔 / 剃须</span><span>健康护理</span><span>厨房用品</span>
+        </div>
+        <div class="grid2" style="margin-top:12px">
+          <div class="mini-card"><div class="m-t">🏪 自营授权店铺</div><div class="m-d">按授权规则运营自有店铺，使用统一模板与选品池，由系统辅助上下架与价格库存同步，享受总部供给与履约能力。</div></div>
+          <div class="mini-card"><div class="m-t">🤝 分销伙伴</div><div class="m-d">按准入标准合作，共享供给与履约能力，按规则分佣对账。</div></div>
         </div>
       </div>
     </div>
-    <div class="card"><h3>上架前必备资料核对表（可复制）</h3>
-      <div class="copy-block"><button class="copy-btn" data-copy="gate_doc">复制核对表</button>
-        <div class="h4">逐 SKU 合规闸门</div><div class="body" id="gate_doc">【上架前必备资料 · 逐 SKU 核对表】
-□ 商品主数据：中文品名 / 品牌 / 规格 / JAN / 箱规 / 单件重量
-□ 报关要素：HS 编码、原产地、申报要素、关税与进口环节税率
-□ 中文标签样张：品名、成分、净含量、原产国、进口商 / 代理商、生产日期与保质期、执行标准
-□ 产品属性归类结论（化妆品 / 普通日用品 / 食品 / 其他）及依据
-□ 化妆品注册凭证或备案凭证（如适用）；特殊化妆品另需注册证
-□ 食品类进口商备案与中文标签（如适用）
-□ IP 授权链文件或「本批次不含 IP 元素」确认（如适用）
-□ 生产日期 / 保质期与到港后剩余可售窗口测算
-□ 闲鱼类目归属与禁用词检查（功效宣称、医疗用语、绝对化用语）
-□ 定价依据：国内同款实售价截图 + 闲鱼在售价截图 + 到岸成本测算表
-□ 售后方案：退换规则、破损补发、批次差异说明话术
-□ 系统合规打标：A / B / C / D 等级 + 审核人 + 审核日期
-—— 任一项缺失，系统不得生成上架任务 ——</div></div>
-      <div class="alert red"><div class="a-t">◆ 硬闸门</div>系统层面把「合规打标」设为上架任务的前置字段：<strong>未打标 = 不生成任务 = 不允许发布</strong>。任何口头放行都不替代系统拦截，避免首单跑通后规模化时失控。</div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p5">
-  <div class="sec"><div class="sec-head"><h2>选品梯队</h2><span class="en">Assortment Tiers</span><span class="tag gold">先合规、后毛利</span></div>
-    <div class="card"><h3>四梯队货盘结构</h3><div class="tier s"><div class="th"><span class="badge">S</span><span class="tt">引流梯队 · 非 IP 贴纸 / 文具 / 小杂货</span><span class="cnt">13 SKU · 第二批解锁</span></div><div class="td">箱规 360–800 件、单价 ¥99–119 JPY，单件成本极低。作用是拉新、做组合装、做赠品、撑店铺动销数据，<strong>不指望单件赚钱</strong>。<br><strong>动作：</strong>按 10 件 / 20 件组合装拆零；严禁单件挂价（运费会吃掉毛利）；不承诺具体款式</div></div><div class="tier a"><div class="th"><span class="badge">A</span><span class="tt">主力梯队 · 毛巾 / 服饰、家居杂货、非特殊监管清洁用品</span><span class="cnt">13 SKU · 首单 9 个</span></div><div class="td">箱规 48–100 件、单价 ¥129–399 JPY，有明确国内同类价格锚点、无功效宣称、售后简单。<br><strong>动作：</strong>首批核心；按 2–3 件套装提客单；到岸成本可测、动销可预测</div></div><div class="tier b"><div class="th"><span class="badge">B</span><span class="tt">利润梯队 · 国际品牌日化 / 洗护（归类确认后）</span><span class="cnt">待归类 · 第二批</span></div><div class="td">パンテーン、ファブリーズ、JOY、BIODERMA 等，国内同款认知度高、比价透明、容易建立信任。<br><strong>动作：</strong>需先完成产品属性归类与中文标签；走小批量、高周转，不囤深库存</div></div><div class="tier c"><div class="th"><span class="badge">C</span><span class="tt">观察梯队 · 白牌美妆、特殊化妆品、食品、IP 周边、限售品</span><span class="cnt">105+ SKU · 暂缓</span></div><div class="td">数量最大、折扣最低、金额最高，但合规与定价双重不确定。<br><strong>动作：</strong><strong>首期不下单</strong>；待一般贸易资质与备案路径跑通、且拿到授权链后再单独立项评估</div></div></div>
-    <div class="card"><h3>首批试单建议：9 个 SKU 各 1 箱</h3>
-      <p class="lead">筛选条件：仅保留非化妆品品类、有 JAN、非 OPEN 定价、非随机混装、无 ★ 未决标记，且逐项排除 IP / 食品 / 医薬部外品 / 防晒美白 / 限售刀具与染发护肤类；结果按整箱金额升序排列。目的是<strong>用最小资金验证三段链路</strong>，而不是追求首单毛利最大化。</p>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>#</th><th>No</th><th>商品（原文节选）</th><th>品类</th><th>入数</th><th>単価 JPY</th><th>整箱 JPY</th><th>折合 CNY</th><th>分级</th></tr></thead><tbody><tr><td class="c">1</td><td class="c">10</td><td>ウィルトール ボタニカル 抗菌除菌ミストスプレー300ml</td><td class="c">家居清洁</td><td class="c num">40</td><td class="c num">¥99</td><td class="c num">¥3,960</td><td class="c num">¥166</td><td class="c"><span class="pill a">归类待确认</span></td></tr><tr><td class="c">2</td><td class="c">41</td><td>ダニクリン　食品保存用袋3枚入り</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥129</td><td class="c num">¥6,192</td><td class="c num">¥260</td><td class="c"><span class="pill a">归类待确认</span></td></tr><tr><td class="c">3</td><td class="c">6</td><td>ファブリーズ おそうじエイド ハウスダストをまとめて固めるスプレー 香料無添加 つめかえ…</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥149</td><td class="c num">¥7,152</td><td class="c num">¥300</td><td class="c"><span class="pill a">归类待确认</span></td></tr><tr><td class="c">4</td><td class="c">7</td><td>JOY 食器洗剤スプレー 海外パッケージ リフレッシングライム　375ml</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥149</td><td class="c num">¥7,152</td><td class="c num">¥300</td><td class="c"><span class="pill a">归类待确认</span></td></tr><tr><td class="c">5</td><td class="c">8</td><td>JOY 食器洗剤スプレー 海外パッケージ フレッシュ&amp;ライト 375ml</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥149</td><td class="c num">¥7,152</td><td class="c num">¥300</td><td class="c"><span class="pill a">归类待确认</span></td></tr><tr><td class="c">6</td><td class="c">42</td><td>ファイナルシャイン お風呂の鏡用ウロコクラッシャー</td><td class="c">家居清洁</td><td class="c num">72</td><td class="c num">¥199</td><td class="c num">¥14,328</td><td class="c num">¥601</td><td class="c"><span class="pill a">归类待确认</span></td></tr><tr><td class="c">7</td><td class="c">44</td><td>TR-06フェイスタオル(新)　（モカ2+白1+ネイビー2)×20</td><td class="c">毛巾/服饰</td><td class="c num">100</td><td class="c num">¥199</td><td class="c num">¥19,900</td><td class="c num">¥834</td><td class="c"><span class="pill g">A 级</span></td></tr><tr><td class="c">8</td><td class="c">46</td><td>TR-08 #バスタオルもういらないHOTEL TOWEL</td><td class="c">毛巾/服饰</td><td class="c num">100</td><td class="c num">¥239</td><td class="c num">¥23,900</td><td class="c num">¥1,002</td><td class="c"><span class="pill g">A 级</span></td></tr><tr><td class="c">9</td><td class="c">45</td><td>TR-07バスタオル(新)　（モカ3+白2)×16</td><td class="c">毛巾/服饰</td><td class="c num">80</td><td class="c num">¥399</td><td class="c num">¥31,920</td><td class="c num">¥1,339</td><td class="c"><span class="pill g">A 级</span></td></tr><tr class="grp"><td colspan="6">首批合计 · 9 个 SKU 各 1 箱</td><td class="c">¥121,656</td><td class="c">¥5,102</td><td class="c">占全量 3.6%</td></tr></tbody></table></div>
-      <div class="alert blue" style="margin-top:12px"><div class="a-t">◆ 标注「归类待确认」的商品</div>
-        家居清洁类中含除菌喷雾、餐具洗剂、消臭芳香剂等，<strong>中国境内产品属性可能归入消毒产品、洗涤剂或普通日用品</strong>，对应的标签与准入要求不同。首单前须由合规岗逐项出具归类结论；无法在首单前确认的，从试单池剔除并顺延候补 SKU。
+  </section>
+
+  <section class="panel" id="t2">
+    <div class="sec">
+      <div class="sec-head"><h2>业务模式与专业分工</h2><span class="en">Business Model & Team</span><span class="tag gold">对外宣讲</span></div>
+
+      <div class="card">
+        <h3>双区协同：日本两团队 + 中国三中心</h3>
+        <div class="org-top"><div class="org-gm">统一管理与业务协同</div></div>
+        <div class="org-cols">
+          <div class="org-col jp">
+            <div class="hd">日本侧 · 供给与履约<small>拿得到 / 收得齐 / 出得去</small></div>
+            <div class="org-body">
+              <div class="unit">
+                <div class="u-h">01 货源对接与履约组 <span class="pill">仓储+客服合并</span></div>
+                <ul>
+                  <li>Trust 月度清单对接：以批发合作身份完成整箱下单、缺货协调与批次问题沟通，把争议挡在出境之前</li>
+                  <li>物流管理：到仓批次核对与拍照留档、拆零组包与加固、集货出库与转运交接</li>
+                  <li>口径同步：箱规、日期、混装比例与异常当日回传，让中国侧实时掌握状态</li>
+                </ul>
+              </div>
+              <div class="unit">
+                <div class="u-h">02 商务合规组 <span class="pill">前置把关</span></div>
+                <ul>
+                  <li>批发合作资质与授权范围维护，结算与对账口径统一管理</li>
+                  <li>清单与商品数据接入，建立 SKU 主数据，采购链路稳定可溯</li>
+                  <li>禁运品与高风险类目前置拦截，避免不合规商品进入流通</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="org-col cn">
+            <div class="hd">中国侧 · 交易与增长<small>选品 / 上架 / 客服 / 履约 / 系统</small></div>
+            <div class="org-body">
+              <div class="unit">
+                <div class="u-h">运营中心 <span class="pill">下设五组</span></div>
+                <ul>
+                  <li>自营店铺组：频道与店铺运营、页面装修、定价改价、活动报名</li>
+                  <li>客服组：售前问答、订单节点触达、退换处理、评价维护</li>
+                  <li>采购组：月度清单筛选、整箱下单与跟单、批次确认</li>
+                  <li>分销与授权组：授权店铺与分销伙伴招募、分佣对账、履约抽检</li>
+                  <li>广告投放组：站内投流、关键词出价、素材生产与效果复盘</li>
+                </ul>
+              </div>
+              <div class="unit">
+                <div class="u-h">技术中心 <span class="pill">下设四模块</span></div>
+                <ul>
+                  <li>闲鱼 API 打通：订单、支付、物流单号自动回传</li>
+                  <li>授权店铺自动化：批量上下架、标题标签模板化、价格库存同步</li>
+                  <li>运营数据后台：单量、动销、毛利、结算统一入库，经营看板共用</li>
+                  <li>货源数据对接：月度清单解析、SKU 主数据、箱规与价格映射</li>
+                </ul>
+              </div>
+              <div class="unit">
+                <div class="u-h">物流履约中心 <span class="pill">转运与清关组</span></div>
+                <ul>
+                  <li>转运商管理、申报与查验、丢件与破损理赔</li>
+                  <li>与客户侧客服协同，物流节点触达与异常处置合流</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="alert blue" style="margin-top:14px">
+          <div class="a-t">🤝 协同原则</div>
+          <b>一条主线、两端分工、一套数据。</b>以「选品 → 上架 → 采购 → 履约 → 售后」为主线：日本侧凭批发合作身份负责供给与履约，把货拿得到、收得齐、出得去；中国侧负责交易与增长，承接选品上架、客服服务与物流配送。两端共用一套选品池与一套数据口径，凡能接口化的环节（清单数据、商品数据、订单支付、物流单号、库存价格、异常告警）一律走 API，人工只处理需要判断与实物的节点。
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>系统能力：四层效率引擎</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th style="width:170px">模块</th><th>定位</th><th>能力清单</th></tr></thead>
+            <tbody>
+              <tr><td><b>① 闲鱼 API 打通</b></td><td>服务自营授权店铺</td><td>订单/支付/物流单号自动回传；异常单自动拦截告警；评价与售后状态同步</td></tr>
+              <tr><td><b>② 授权店铺自动化</b></td><td>用系统管店</td><td>批量上下架、标题标签模板化；价格库存同步、下单后自动改价；统一总部模板减少漏改漏下架</td></tr>
+              <tr><td><b>③ 运营数据后台</b></td><td>一套口径看全盘</td><td>单量/动销/毛利/结算统一入库；日出经营看板双区共用；按类目/SKU/店铺三维拆解</td></tr>
+              <tr><td><b>④ 货源清单数据对接</b></td><td>供给搬进系统</td><td>月度清单自动解析为 SKU 主数据；箱规、日期与价格映射同步；库存对齐防超卖错价</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>为什么选择这套模式</h3>
+        <div class="grid3">
+          <div class="mini-card"><div class="m-t">货源不靠运气</div><div class="m-d">Trust 月度清单与批发供货，商品为全新品牌库存，箱规与价格清晰、供给稳定，采购成本与供给节奏清晰可控。</div></div>
+          <div class="mini-card"><div class="m-t">流程可以复制</div><div class="m-d">10 步标准流程、统一模板与系统工具，自营授权店铺与分销伙伴按同一套方法执行，降低个人能力依赖。</div></div>
+          <div class="mini-card"><div class="m-t">服务看得见</div><div class="m-d">到仓照片、物流单号、节点触达、售后留痕，每个关键动作可核对、可追溯。</div></div>
+        </div>
       </div>
     </div>
-    <div class="card"><h3>第二批解锁池：资料回函后追加</h3>
-      <p class="lead">S 梯队贴纸 / 玩具共 13 个 SKU <strong>全部为 OPEN 定价或随机混装</strong>，且多为无 JAN，因此首单一律不纳入；B 梯队国际品牌日化需先完成产品属性归类与中文标签。以下 8 项作为资料回函后的追加候选，合计约 <strong>¥15,427 CNY</strong>。</p>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>No</th><th>商品（原文节选）</th><th>入数</th><th>単価 JPY</th><th>整箱 CNY</th><th>梯队</th><th>当前卡点</th><th>解锁条件</th></tr></thead><tbody><tr><td class="c">143</td><td>TR-11　動物おしりシール　6種</td><td class="c">720</td><td class="c num">¥99</td><td class="c num">¥2,989</td><td>S 梯队 · 贴纸</td><td>OPEN 定价 + 无 JAN + 6 种混装</td><td><span class="pill a">P0 第 3 / 4 项回函</span></td></tr><tr><td class="c">144</td><td>TR-12　アニマルおしりシール　8種</td><td class="c">800</td><td class="c num">¥99</td><td class="c num">¥3,321</td><td>S 梯队 · 贴纸</td><td>OPEN 定价 + 无 JAN + 8 种混装</td><td><span class="pill a">P0 第 3 / 4 项回函</span></td></tr><tr><td class="c">145</td><td>TR-15　クリスタルシール 12種</td><td class="c">720</td><td class="c num">¥109</td><td class="c num">¥3,291</td><td>S 梯队 · 贴纸</td><td>OPEN 定价 + 12 种混装</td><td><span class="pill a">P0 第 3 / 4 项回函</span></td></tr><tr><td class="c">151</td><td>アニマル シール帳 A7サイズ 4種アソート</td><td class="c">192</td><td class="c num">¥299</td><td class="c num">¥2,407</td><td>S 梯队 · 贴纸</td><td>OPEN 定价 + 4 种混装</td><td><span class="pill a">P0 第 3 / 4 项回函</span></td></tr><tr><td class="c">154</td><td>ミニスクイーズ キーホルダータイプ15種 ランダムアソート</td><td class="c">300</td><td class="c num">¥89</td><td class="c num">¥1,120</td><td>S 梯队 · 玩具</td><td>OPEN 定价 + 无 JAN + 15 种随机</td><td><span class="pill a">P0 第 3 / 4 项回函</span></td></tr><tr><td class="c">1</td><td>パンテーン モイストスムースケア コンディショナー 詰め替え 300g</td><td class="c">48</td><td class="c num">¥169</td><td class="c num">¥340</td><td>B 梯队 · 国际日化</td><td>洗护发，需判定产品属性归类</td><td><span class="pill a">归类结论 + 中文标签</span></td></tr><tr><td class="c">59</td><td>BIODERMA(ビオデルマ) サンシビオ エイチツーオー H2O ヴィクトリア…</td><td class="c">36</td><td class="c num">¥1,099</td><td class="c num">¥1,659</td><td>B 梯队 · 国际日化</td><td>卸妆水，需化妆品备案与标签</td><td><span class="pill a">P0 第 6 项 + 备案路径</span></td></tr><tr><td class="c">5</td><td>ファブリーズ おそうじエイド ハウスダストをまとめて固めるスプレー リネンの香り…</td><td class="c">48</td><td class="c num">¥149</td><td class="c num">¥300</td><td>A 梯队 · 家居清洁</td><td>JAN 待补录</td><td><span class="pill a">主数据补齐</span></td></tr></tbody></table></div>
-      <div class="alert green" style="margin-top:12px"><div class="a-t">◆ 分两批的意义</div>
-        首单 A 批用「合规确定性最高」的 9 个 SKU 把报关、标签、成本、动销链路跑通；B 批在拿到书面资料后再追加，<strong>既不耽误启动，也不拿未决信息冒险</strong>。两批合计仍远低于全量 ¥143,061 CNY 的资金敞口。
+  </section>
+
+  <section class="panel" id="t3">
+    <div class="sec">
+      <div class="sec-head"><h2>全链路服务流程</h2><span class="en">End-to-End Service Flow</span><span class="tag green">客户可见</span></div>
+
+      <div class="card">
+        <h3>标准流程 · 10 步节点</h3>
+<div class="step cust"><div class="s-n">1</div><div class="s-c">
+          <div class="s-t">中国商品选品定款 <span class="who">中国侧 · 采购组</span><span class="api full">API 可对接</span></div>
+          <div class="s-meta"><span>输入：<b>Trust 月度特价清单</b></span><span>输出：<b>选品表 + 定价测算</b></span></div>
+          <div class="s-d">从 Trust 月度特价清单中筛选商品，核对 JAN、箱规、批次数量、参考价与动销预期，控制起订量与资金占用，形成确认后的选品表。</div>
+          <div class="s-api">🔌 标准化 API 对接：月度清单自动解析为 SKU 主数据，箱规、日期与价格映射同步；选品数据回流运营数据后台供定价与补货判断。</div>
+        </div></div>
+<div class="step cust"><div class="s-n">2</div><div class="s-c">
+          <div class="s-t">中国商品上架 <span class="who">中国侧 · 自营店铺组</span><span class="api full">API 可对接</span></div>
+          <div class="s-meta"><span>系统：<b>模板化上架</b></span><span>输出：<b>可成交商品页</b></span></div>
+          <div class="s-d">按统一模板制作标题、主图、详情与标签，如实描述规格、批次与随机混装情况，标明运费规则与到货时效；定价改价、活动报名与频道位争取同步跟进，抢曝光。</div>
+          <div class="s-api">🔌 标准化 API 对接：闲鱼接口批量上下架、标题与标签模板化、价格与库存同步、下单后自动改价；异常单自动拦截告警。</div>
+        </div></div>
+<div class="step svc"><div class="s-n">3</div><div class="s-c">
+          <div class="s-t">客服接单与售前服务 <span class="who">中国侧 · 客服组</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>触点：<b>闲鱼站内</b></span><span>关键：<b>预期管理</b></span></div>
+          <div class="s-d">解答规格、箱规、到货时间与批次差异；说明采购流程、取消规则与退换政策；下单后主动触达节点，缺货时提供替代方案。所有沟通在站内完成并留痕。</div>
+          <div class="s-api amber">🔌 可 API 部分：订单与支付信息自动回传系统、缺货状态自动告警、节点触达自动触发。保留人工：规格咨询、方案建议与预期沟通。</div>
+        </div></div>
+<div class="step "><div class="s-n">4</div><div class="s-c">
+          <div class="s-t">日本 Trust 采购下单 <span class="who">日本侧 · 货源对接与履约组</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>方式：<b>整箱批发下单</b></span><span>系统：<b>采购跟单</b></span></div>
+          <div class="s-d">依据选品表通过 Trust 批发渠道按下单箱数采购，核对商品编号、批次与数量；遇缺货或货品问题当日回传中国侧，由客服给出替代方案或取消处理。</div>
+          <div class="s-api amber">🔌 可 API 部分：清单库存与售价对齐、下单指令与采购状态回传、缺货自动告警。保留人工：批次判断、异常协调与替代方案沟通。</div>
+        </div></div>
+<div class="step "><div class="s-n">5</div><div class="s-c">
+          <div class="s-t">到仓复检与拍照留档 <span class="who">日本侧 · 履约组</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>输出：<b>入库照片</b></span><span>时效：<b>免费仓储 60 天起算</b></span></div>
+          <div class="s-d">整箱到仓后核对批次、数量、包装与日期，拍照留档；错发漏发与异常当日回传，把争议挡在出境之前。照片同步客户确认，作为售后凭证。</div>
+          <div class="s-api amber">🔌 可 API 部分：入库状态与照片自动上传、仓储计时与超期提醒自动触发、异常单自动告警。保留人工：实物复检、批次核对与日期判定。</div>
+        </div></div>
+<div class="step svc"><div class="s-n">6</div><div class="s-c">
+          <div class="s-t">运费结算与发货确认 <span class="who">中国侧 · 客服组</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>关键：<b>按实重补差</b></span><span>风险节点：<b>纠纷高发</b></span></div>
+          <div class="s-d">页面标注预付运费；到仓后客服发送实际重量并联系补运费，客户拍下专属运费链接。额外包装预估 50g–500g，出库后按实际重量退款。</div>
+          <div class="s-api amber">🔌 可 API 部分：实重数据回传、运费自动测算、专属运费链接生成、支付状态同步与催付提醒。保留人工：费用解释与争议沟通。</div>
+        </div></div>
+<div class="step "><div class="s-n">7</div><div class="s-c">
+          <div class="s-t">拆零组包与发货 <span class="who">日本侧 · 履约组</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>可选：<b>合单 / 拍照 / 加固</b></span><span>说明：<b>大箱规需组合装</b></span></div>
+          <div class="s-d">按商品特性执行拆零、组合装、加固与拍照；贴纸等大箱规商品以组合装形式发货，避免单件运费吞掉货值。超过 60 天未处理将按规则自动发货。</div>
+          <div class="s-api amber">🔌 可 API 部分：合单指令下发、组合装 BOM 同步、发货渠道与状态回传、超期自动发货规则触发。保留人工：拆零组包、加固操作与易碎品判定。</div>
+        </div></div>
+<div class="step "><div class="s-n">8</div><div class="s-c">
+          <div class="s-t">转运清关 <span class="who">中国侧 · 物流履约中心</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>合规：<b>日本侧前置把关</b></span><span>税费：<b>代缴 / 自理</b></span></div>
+          <div class="s-d">申报与查验；中通/韵达、顺丰为本店代缴税，EMS 税费自理。海关抽查导致清关顺延属常见情况，须提前告知客户并做好预期管理。</div>
+          <div class="s-api amber">🔌 可 API 部分：转运单号与清关状态回传、税费信息同步、延误自动告警与节点通知。保留人工：申报决策、查验配合与异常处置。</div>
+        </div></div>
+<div class="step "><div class="s-n">9</div><div class="s-c">
+          <div class="s-t">国内配送 <span class="who">中国侧 · 物流履约中心 + 客服</span><span class="api full">API 可对接</span></div>
+          <div class="s-meta"><span>系统：<b>单号自动回传</b></span><span>动作：<b>节点触达</b></span></div>
+          <div class="s-d">物流单号回传闲鱼；订单节点主动触达，异常件当日反馈并给替代方案。</div>
+          <div class="s-api">🔌 标准化 API 对接：物流单号自动回传闲鱼、签收状态与轨迹同步、节点触达自动触发、异常件自动拦截告警。</div>
+        </div></div>
+<div class="step svc"><div class="s-n">10</div><div class="s-c">
+          <div class="s-t">签收与售后闭环 <span class="who">中国侧 · 客服组</span><span class="api part">部分 API</span></div>
+          <div class="s-meta"><span>窗口：<b>签收 24 小时内</b></span><span>动作：<b>评价维护 / 差评回捞</b></span></div>
+          <div class="s-d">签收后 24 小时内可提出错发漏发异议；评价状态同步系统，差评回捞，问题回流选品与履约环节形成闭环。</div>
+          <div class="s-api amber">🔌 可 API 部分：评价与售后状态同步回系统、异议单自动建单、24 小时窗口自动计时。保留人工：责任判定、退换沟通与评价维护。</div>
+        </div></div>
+      </div>
+
+      <div class="card">
+        <h3>客服服务：贯穿全程的服务主线</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th style="width:110px">阶段</th><th>服务内容</th><th>服务标准</th></tr></thead>
+            <tbody>
+              <tr><td><b>售前</b></td><td>规格、批次、运费、到货时间答疑；采购流程与规则说明；缺货替代方案</td><td>口径统一、不夸大、不承诺确定性结果</td></tr>
+              <tr><td><b>下单</b></td><td>订单确认、取消规则告知、采购启动通知</td><td>关键信息站内留痕</td></tr>
+              <tr><td><b>到仓</b></td><td>入库照片同步、实际重量告知、运费补差与发货方式确认</td><td>24 小时内触达，费用透明</td></tr>
+              <tr><td><b>在途</b></td><td>清关进度、物流单号、延误说明与加急渠道咨询</td><td>节点主动触达，异常当日反馈</td></tr>
+              <tr><td><b>签收</b></td><td>收货确认、24 小时异议受理、错漏发处理</td><td>责任清晰、凭证齐全</td></tr>
+              <tr><td><b>售后</b></td><td>退换退款处理、评价维护、差评回捞、复购引导</td><td>按规则处理，问题回流改进</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>到仓直发 vs 到仓囤货</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th style="width:120px">对比维度</th><th>到仓直发</th><th>到仓囤货</th></tr></thead>
+            <tbody>
+              <tr><td><b>作业方式</b></td><td>商品到仓后直接发货</td><td>先存仓，等待多单合并</td></tr>
+              <tr><td><b>时效</b></td><td class="yes">最快 3–5 天</td><td class="neg">视囤货周期，时效较长</td></tr>
+              <tr><td><b>费用</b></td><td>标价即到手价，更省心</td><td class="yes">支持合单，分摊国际运费更划算</td></tr>
+              <tr><td><b>可选项</b></td><td>标准发货</td><td class="yes">拍照服务、发货方式、加固方式更灵活</td></tr>
+              <tr><td><b>适合客户</b></td><td>急用、单件、尝鲜</td><td>多件、价格敏感、愿等待</td></tr>
+              <tr><td><b>提示</b></td><td>运费按实重补差，提前说明</td><td>合单可能导致税费变高；易碎/异形不支持</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>可直接使用的对外话术</h3>
+<div class="copy-block"><button class="copy-btn">复制</button><div class="h4">📌 运费补差通知</div><div class="body">亲，您的商品已到日本仓并完成入库拍照，实际重量为 ___g，预估国际运费 ___ 元（含包装预估 ___g）。请在本链接支付专属运费，我们收到后 24 小时内安排合箱发货。如需合单、加固或拍照服务，请在本店留言告知，我们统一安排～</div></div>
+<div class="copy-block"><button class="copy-btn">复制</button><div class="h4">📌 清关延误说明</div><div class="body">亲，您的包裹已进入国内清关环节。近期海关抽查较多，实际清关时效以海关为准，节假日后可能顺延，属于常见情况，我们会持续跟进并第一时间同步您。如需加急可在本店咨询特快渠道～</div></div>
+<div class="copy-block"><button class="copy-btn">复制</button><div class="h4">📌 到仓超期提醒</div><div class="body">亲，您的商品已到仓并享受 60 天免费仓储，目前剩余 ___ 天。超期后将进入有偿保管（2 元/单/天），超存 90 天将自动安排发货。建议您尽快确认发货方式，避免产生额外费用～</div></div>
+<div class="copy-block"><button class="copy-btn">复制</button><div class="h4">📌 批次差异说明</div><div class="body">亲，本批商品为日本品牌库存尾货，包装与批次可能略有差异，商品规格与品质以详情页标注为准。如介意包装版本，可在下单前咨询客服确认当前批次，我们会如实说明～</div></div>
       </div>
     </div>
-    <div class="card"><h3>定价方法与拆零设计（可复制）</h3>
-      <div class="copy-block"><button class="copy-btn" data-copy="price_rule">复制定价法</button>
-        <div class="h4">三锚点定价法</div><div class="body" id="price_rule">【三锚点定价法 · 每个 SKU 上架前必填】
-上限 P_max = 国内主流电商同款 / 同规格实售价 × 0.85（取近 30 天成交价，非挂牌价）
-参考 P_ref = 闲鱼同款在售中位价（取≥10 个在售样本，剔除异常低价）
-下限 P_min = 单件到岸成本 × (1 + 目标毛利率) + 平台与履约费用
-有效定价区 = [ P_min , min(P_max, P_ref) ]
-判定：若 P_min &gt; min(P_max, P_ref) → 该 SKU 无利润空间，直接淘汰，不下单、不上架
-禁用：不得使用清单「参考/定価」作为任何定价依据或宣传锚点
-禁用：不得在标题 / 主图使用「原价 ¥X」「X 折」等基于定価的比价表述</div></div>
-      <div class="copy-block"><button class="copy-btn" data-copy="combine">复制拆零规则</button>
-        <div class="h4">组合装拆零设计</div><div class="body" id="combine">【组合装拆零设计 · 针对 360–800 件/箱的大箱规】
-目的：把低客单、高件数的库存转成可动销的订单，同时摊薄单件履约成本
-· 贴纸 / 文具：10 件随机包 / 20 件主题包 / 50 件分享包，明示「随机不指定款式」
-· 毛巾 / 服饰：2 条装、3 条装、家庭组合装，按色系固定搭配降低售后争议
-· 清洁用品：同系列 2 瓶装 / 补充装 + 正装组合，提升客单并减少单件运费占比
-· 跨品类组合：A 级主力 + S 级贴纸作赠品，用赠品拉动主力款转化
-拆零后必须重新核算：二次包材 + 分拣人工 + 单件国内快递，计入到岸成本模型</div></div>
-      <div class="alert amber"><div class="a-t">◆ 为什么必须禁用「定価」做宣传锚</div>
-        清单中 62 个 SKU 折扣 ≤1 折，看似具备极强比价话术。但这些定価多来自白牌建议零售价，<strong>缺乏可验证的公开成交依据</strong>；以其宣传「原价 / 折扣」既可能构成价格误导，也会把售价定在无人接盘的位置。对外只用「日本渠道库存价」这一类不含比价承诺的表述。</div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p6">
-  <div class="sec"><div class="sec-head"><h2>资金与成本</h2><span class="en">Unit Economics</span><span class="tag gold">参数化模型</span></div>
-    <div class="alert blue"><div class="a-t">◆ 先说清楚模型的边界</div>
-      清单标注「送料込み価格」只含<strong>日本国内运费</strong>。下列测算中的国际运费、税率、国内履约均为<strong>占位参数</strong>，用于建立计算框架与决策阈值；<strong>正式下单前必须由货代与报关行以实际报价替换</strong>，否则任何毛利结论都不成立。
-    </div>
-    <div class="card"><h3>三种下单场景</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>场景</th><th>SKU 数</th><th>订货方式</th><th>货值 JPY</th><th>折合 CNY</th><th>结论</th><th>判断依据</th></tr></thead><tbody><tr><td><strong>场景一 · 全量铺货</strong></td><td class="c num">152</td><td>每 SKU 各 1 箱</td><td class="c num">¥3,411,566</td><td class="c num"><strong>¥143,061</strong></td><td class="c"><span class="pill r">否决</span></td><td>12,242 件需一次性动销；美妆占比 64.8% 且合规未闭环；滞销与下架风险不可控</td></tr><tr><td><strong>场景二 · A/B 级扩量</strong></td><td class="c num">约 40</td><td>首批验证后按动销补货</td><td class="c num">—</td><td class="c num"><strong>约 ¥30,000–40,000</strong></td><td class="c"><span class="pill a">条件触发</span></td><td>仅在场景三 21 天动销达标、合规资料齐备后启动；单 SKU 补货不超过 3 箱</td></tr><tr><td><strong>场景三 · 最小验证</strong></td><td class="c num">9</td><td>低风险 SKU 各 1 箱</td><td class="c num">¥121,656</td><td class="c num"><strong>¥5,102</strong></td><td class="c"><span class="pill g">建议首单</span></td><td>仅占全量货值 3.6%；目标不是赚钱，是跑通到岸成本、上架合规与动销数据</td></tr></tbody></table></div>
-      <div class="grid3" style="margin-top:14px">
-        <div class="mini-card"><div class="m-t">全量货值</div><div class="big-num">¥143,061<em> CNY</em></div><div class="muted">152 SKU × 各 1 箱 · 12,242 件</div></div>
-        <div class="mini-card"><div class="m-t">建议首单</div><div class="big-num">¥5,102<em> CNY</em></div><div class="muted">9 SKU · 占全量 3.6%</div></div>
-        <div class="mini-card"><div class="m-t">首单件数</div><div class="big-num">584<em> 件</em></div><div class="muted">约 4.8% 的全量件数</div></div>
+  </section>
+
+  <section class="panel" id="t4">
+    <div class="sec">
+      <div class="sec-head"><h2>服务保障体系</h2><span class="en">Service Assurance</span><span class="tag green">客户可见</span></div>
+
+      <div class="card">
+        <h3>仓储与时效保障</h3>
+        <div class="grid3">
+          <div class="mini-card"><div class="m-t">60 天免费仓储</div><div class="m-d">包裹抵达日本仓后享有 60 天免费仓储，给客户充足的确认与合单时间。</div></div>
+          <div class="mini-card"><div class="m-t">30 天有偿保管</div><div class="m-d">超期进入有偿保管期，按每单 2 元/天计费，费用规则提前告知。</div></div>
+          <div class="mini-card"><div class="m-t">90 天处置规则</div><div class="m-d">超存 90 天将自动选择无物流发货，避免长期占用仓储资源。</div></div>
+        </div>
+        <div class="alert blue" style="margin-top:12px">
+          <div class="a-t">⏱ 时效说明</div>
+          整体时效 7–15 天，受日本采购发货与国际物流影响；到仓直发模式最快 3–5 天。海关抽查、节假日与同批次收件信息重复会影响清关顺序，实际时效以海关为准。
+        </div>
+      </div>
+
+<div class="card">
+        <h3>物流渠道与包装服务</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th style="width:130px">渠道</th><th>特点</th><th>适用场景</th></tr></thead>
+            <tbody>
+              <tr><td><b>EMS</b></td><td>海关抽检、默认实报；服饰衣物类默认仅支持 EMS</td><td>衣物、鞋类、未提供身份证号的订单</td></tr>
+              <tr><td><b>中通 / 韵达</b></td><td>本店代缴税，需提供大陆身份证号用于报关，随机发货</td><td>常规品类、希望税费代缴</td></tr>
+              <tr><td><b>顺丰</b></td><td>本店代缴税，订单金额超 1000 元另收 0.5% 保价费</td><td>高价值商品、偏好顺丰配送</td></tr>
+              <tr><td><b>小包专线</b></td><td>小件专用航空线路，限 500g 以下，仅限指定品类</td><td>色卡、明信片、卡牌、立牌、徽章、毛绒玩具、杯垫、钥匙扣</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="muted" style="margin-top:9px">小包专线暂不支持海南、甘肃、宁夏、青海、新疆、西藏等地区；重量为包含快递包装的重量。</div>
+      </div>
+<div class="card">
+        <h3>装箱与加固服务</h3>
+        <div class="tbl-wrap">
+          <table class="compact">
+            <thead><tr><th>服务项目</th><th>说明</th><th class="c">价格</th></tr></thead>
+            <tbody>
+              <tr><td>额外气泡</td><td>物流外箱单独加双层气泡膜</td><td class="c">10 元/件</td></tr>
+              <tr><td>额外套袋</td><td>物流外箱单独加额外套袋</td><td class="c">15 元/单</td></tr>
+              <tr><td>限发合单</td><td>多个商品一起寄发，超 1kg 后</td><td class="c">5 元/单</td></tr>
+              <tr><td>包裹内附件</td><td>需添置用品请单独告知客服</td><td class="c">25 元/件</td></tr>
+              <tr><td>加固打包手续费</td><td>尺寸过大或超重，与运费同付</td><td class="c">40 元/单</td></tr>
+              <tr><td>超期仓储</td><td>超 60 天后按天计费</td><td class="c">2 元/天·单</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>合规经营承诺</h3>
+        <div class="grid2">
+          <div class="mini-card"><div class="m-t">站内交易</div><div class="m-d">商品信息、沟通与交易均在闲鱼站内完成；不引导站外交易，不发布第三方联系方式与外部链接。</div></div>
+          <div class="mini-card"><div class="m-t">如实描述</div><div class="m-d">品牌库存商品存在包装批次差异、日期标注与随机混装情况，均如实呈现；图片与描述一致即视为符合预期。</div></div>
+          <div class="mini-card"><div class="m-t">依法申报</div><div class="m-d">按海关要求如实申报，税费以海关税单为准；跨境交易遵循平台与海关相关规定，不分解订单规避申报。</div></div>
+          <div class="mini-card"><div class="m-t">信息保护</div><div class="m-d">报关所需身份信息仅用于申报用途，最小化收集、妥善保管，不作其他用途。</div></div>
+        </div>
       </div>
     </div>
-    <div class="card"><h3>单件到岸成本模型</h3>
-      <div class="formula"><div class="fl">LANDED COST / 单件到岸成本</div>
-        <code>C_landed = P_unit × FX + W_unit × F_intl + Tax% × (P_unit × FX) + C_domestic + C_loss</code><br>
-        <code>P_floor = C_landed × (1 + 目标毛利率) + 平台与支付费用</code><br>
-        <code>可下单条件：P_floor ≤ min(国内同款实售价 × 0.85, 闲鱼在售中位价)</code>
-        <div class="fn">P_unit＝清单単価(JPY/件)　FX＝汇率　W_unit＝单件重量(kg)　F_intl＝国际段综合运费(CNY/kg)<br>
-        Tax%＝进口环节综合税负　C_domestic＝国内快递＋二次包材　C_loss＝损耗与售后计提</div>
+  </section>
+
+  <section class="panel" id="t5">
+    <div class="sec">
+      <div class="sec-head"><h2>费用标准与服务规则</h2><span class="en">Fees & Policies</span><span class="tag green">客户可见</span></div>
+
+      <div class="card">
+        <h3>退货退款规则</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th style="width:180px">订单状态</th><th style="width:230px">具体情形</th><th style="width:120px">是否可退款</th><th>退货物流费</th></tr></thead>
+            <tbody>
+              <tr class="grp"><td colspan="4">订单入库前</td></tr>
+              <tr><td rowspan="5">入库前</td><td>拍下商品，尚未下单采购</td><td class="yes">可全额退款</td><td rowspan="5" class="c">无</td></tr>
+              <tr><td>下单成功，货源方未发货，7 天内</td><td class="no">不可退款</td></tr>
+              <tr><td>下单成功，货源方未发货，超出 7 天</td><td class="yes">可全额退款</td></tr>
+              <tr><td>货源方已发货但未入库，20 天以内</td><td class="no">不可退款</td></tr>
+              <tr><td>货源方已发货但未入库，超出 20 天</td><td class="yes">可全额退款</td></tr>
+              <tr class="grp"><td colspan="4">订单入库后</td></tr>
+              <tr><td>检查错发漏发订单</td><td>仓库检查发现异常时</td><td class="yes">可全额退款</td><td rowspan="3" class="c">无</td></tr>
+              <tr><td>检查错发漏发订单</td><td>仓库检查无异常</td><td class="no">不可退款</td></tr>
+              <tr><td>入库拍照服务订单</td><td>买家 24 小时内提出异常 / 超过 24 小时未提出异议</td><td><span class="neg">可协商售后</span> / <span class="no">不可退款</span></td></tr>
+              <tr class="grp"><td colspan="4">订单发货后</td></tr>
+              <tr><td>发货后</td><td>买家因个人原因申请退款，或拒绝收货</td><td class="no">不可退款</td><td class="c">无</td></tr>
+              <tr><td>发货后</td><td>因物流原因导致的丢件，或包裹外箱破损导致商品损失</td><td class="yes">可全额退款</td><td class="c"><b>本店承担</b></td></tr>
+              <tr><td>发货后</td><td>买家签收 24 小时内发现错发漏发（仓库检查失误）</td><td class="yes">可全额退款</td><td class="c"><b>本店承担</b></td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>参数</th><th>取值</th><th>说明 / 替换要求</th></tr></thead><tbody><tr><td><strong>汇率</strong></td><td>1 JPY = 0.041934 CNY</td><td>2026-11-30 央行中间价，按月更新</td></tr><tr><td><strong>清单单价</strong></td><td>JPY / 件，含日本国内运费</td><td>不含国际段、保险、报关、税费</td></tr><tr><td><strong>国际段综合运费</strong></td><td>占位 ¥30 / kg</td><td><strong>必须以货代实际报价替换</strong>，按箱重 × 单件重量分摊</td></tr><tr><td><strong>进口环节税费</strong></td><td>占位按货值 13% 综合估算</td><td><strong>必须以报关行 HS 归类与税率表替换</strong>，不同品类差异大</td></tr><tr><td><strong>国内快递 + 包材</strong></td><td>占位 ¥1.2 – 3.5 / 件</td><td>组合装可摊薄，单件发货会显著吞掉毛利</td></tr><tr><td><strong>损耗与售后</strong></td><td>占位 5%</td><td>破损、错发、退换、批次差异</td></tr><tr><td><strong>平台与支付费用</strong></td><td>按平台当期规则计入</td><td>在定价下限公式中单列，不并入到岸成本</td></tr></tbody></table></div>
-      <p class="muted" style="margin:12px 0 8px">以下为<strong>占位参数下的算例</strong>，仅演示模型如何读数，不作为报价依据：</p>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>算例 SKU</th><th>入数</th><th>单件 kg</th><th>货值</th><th>国际段</th><th>税费</th><th>国内+损耗</th><th>到岸成本</th><th>建议售价区间</th></tr></thead><tbody><tr><td>No.1 パンテーン 补充装 300g</td><td class="c num">48</td><td class="c num">0.30</td><td class="c num">¥7.09</td><td class="c num">¥9.00</td><td class="c num">¥0.92</td><td class="c num">¥3.50+¥1.03</td><td class="c num"><strong>¥21.53</strong></td><td class="c num">¥32 – 47</td></tr><tr><td>No.10 除菌喷雾 300ml</td><td class="c num">40</td><td class="c num">0.35</td><td class="c num">¥4.15</td><td class="c num">¥10.50</td><td class="c num">¥0.54</td><td class="c num">¥3.50+¥0.93</td><td class="c num"><strong>¥19.63</strong></td><td class="c num">¥29 – 43</td></tr><tr><td>No.44 フェイスタオル</td><td class="c num">100</td><td class="c num">0.10</td><td class="c num">¥8.34</td><td class="c num">¥3.00</td><td class="c num">¥1.08</td><td class="c num">¥3.50+¥0.80</td><td class="c num"><strong>¥16.73</strong></td><td class="c num">¥25 – 37</td></tr><tr><td>No.144 アニマルおしりシール</td><td class="c num">800</td><td class="c num">0.01</td><td class="c num">¥4.15</td><td class="c num">¥0.30</td><td class="c num">¥0.54</td><td class="c num">¥1.20+¥0.31</td><td class="c num"><strong>¥6.50</strong></td><td class="c num">¥10 – 14</td></tr></tbody></table></div>
-      <div class="alert amber" style="margin-top:12px"><div class="a-t">◆ 模型给出的第一个警告</div>
-        No.144 这类 <strong>800 件/箱、单件 ¥4.15</strong> 的贴纸，单件国内快递就能超过货值本身。<strong>大箱规 SKU 如果不做组合装，卖一件亏一件</strong>；因此「拆零设计」不是可选项，而是这类 SKU 能否成立的前提。
+
+      <div class="card">
+        <h3>买前须知 · 核心条款</h3>
+        <div class="grid2">
+          <div class="mini-card">
+            <div class="m-t">退换货政策</div>
+            <div class="m-d">① 品牌库存商品不支持无理由退货，下单后不支持主动取消。<br>② 商品到仓后，入库 <b>50 天内</b>可申请退货（出库后不支持）。<br>③ 包装批次差异与细微色差不支持退货。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">物流信息</div>
+            <div class="m-d">发货地：日本；时效 <b>7–15 天</b>（日本发货 + 国际运输）。海关抽查会影响清关时效。大件或多数量商品可能需拆箱（需补服务费）。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">关税说明</div>
+            <div class="m-d">EMS 税费自理，海关抽检默认实报；中通/韵达、顺丰由本店代缴税，应征税额 <b>≤50 元免收</b>，税率按品类（一般 13–20%，高档品 50%），以海关税单为准。行邮税税率分 3% / 13% / 20% / 50% 四档。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">合单服务</div>
+            <div class="m-d">易碎品、异形件暂不支持合单；按海关规定税费按包裹总价计算，合单后税费可能变高。每笔订单商品数少于 30 件可享错漏发检查服务。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">增值服务</div>
+            <div class="m-d">可选拍照服务、发货方式与加固方式；打包加固、额外气泡、额外套袋等按需选购，费用见服务保障页。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">特别提醒</div>
+            <div class="m-d">本店商品均为日本货源商品，如需取消请在下单成功后 <b>1 小时内</b>取消，超时无法申请退款。随机混装商品不指定具体款式。</div>
+          </div>
+        </div>
+      </div>
+
+<div class="card">
+        <h3>异形件标准（不支持合单）</h3>
+        <div class="tbl-wrap">
+          <table class="compact">
+            <thead><tr><th style="width:50px">#</th><th>判定标准</th></tr></thead>
+            <tbody>
+              <tr><td class="c">①</td><td>正方形/长方形常规包装重量 &gt; 10kg，或箱子任意边长 &gt; 60cm，或三边总长 &gt; 120cm</td></tr>
+              <tr><td class="c">②</td><td>非书籍商品重量 &gt; 10kg，书籍类商品重量 &gt; 20kg</td></tr>
+              <tr><td class="c">③</td><td>附带厂商正规全新包装盒（彩盒）的：全新电饭煲、游戏机、电脑</td></tr>
+              <tr><td class="c">④</td><td>全部缝纫机、显示器、露营灯（带玻璃罩）、易碎材质锅</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+<div class="card">
+        <h3>国际运费价格表（到手价，国内物流不另收费）</h3>
+        <div class="tbl-wrap">
+          <table class="compact">
+            <thead><tr><th>重量 (g)</th><th class="c">小包专线</th><th class="c">中通/韵达</th><th class="c">顺丰</th><th class="c">EMS</th></tr></thead>
+            <tbody>
+              <tr><td>≤100</td><td class="c">19</td><td class="c">20</td><td class="c">30</td><td class="c" rowspan="5">76</td></tr>
+              <tr><td>≤200</td><td class="c">23</td><td class="c">28</td><td class="c">38</td></tr>
+              <tr><td>≤300</td><td class="c">28</td><td class="c">36</td><td class="c">46</td></tr>
+              <tr><td>≤400</td><td class="c">33</td><td class="c">40</td><td class="c">50</td></tr>
+              <tr><td>≤500</td><td class="c">38</td><td class="c">45</td><td class="c">55</td></tr>
+              <tr><td>≤600</td><td class="c" rowspan="20">暂不支持</td><td class="c">50</td><td class="c">60</td><td class="c">84</td></tr>
+              <tr><td>≤700</td><td class="c">52</td><td class="c">62</td><td class="c">92</td></tr>
+              <tr><td>≤800</td><td class="c">54</td><td class="c">64</td><td class="c">99</td></tr>
+              <tr><td>≤900</td><td class="c">56</td><td class="c">66</td><td class="c">107</td></tr>
+              <tr><td>≤1000</td><td class="c">58</td><td class="c">68</td><td class="c">115</td></tr>
+              <tr><td>≤1100</td><td class="c">60</td><td class="c">70</td><td class="c" rowspan="3">131</td></tr>
+              <tr><td>≤1200</td><td class="c">62</td><td class="c">72</td></tr>
+              <tr><td>≤1250</td><td class="c">64</td><td class="c">74</td></tr>
+              <tr><td>≤1300</td><td class="c">66</td><td class="c">76</td><td class="c" rowspan="3">146</td></tr>
+              <tr><td>≤1400</td><td class="c">66</td><td class="c">78</td></tr>
+              <tr><td>≤1500</td><td class="c">68</td><td class="c">78</td></tr>
+              <tr><td>≤1600</td><td class="c">70</td><td class="c">80</td><td class="c" rowspan="3">162</td></tr>
+              <tr><td>≤1700</td><td class="c">72</td><td class="c">82</td></tr>
+              <tr><td>≤1800</td><td class="c">74</td><td class="c">84</td><td class="c" rowspan="2">177</td></tr>
+              <tr><td>≤1900</td><td class="c">76</td><td class="c">86</td></tr>
+              <tr><td>≤2000</td><td class="c">78</td><td class="c">88</td><td class="c" rowspan="6">203</td></tr>
+              <tr><td>≤2100</td><td class="c">85</td><td class="c">95</td></tr>
+              <tr><td>≤2200</td><td class="c">88</td><td class="c">98</td></tr>
+              <tr><td>≤2300</td><td class="c">90</td><td class="c">100</td></tr>
+              <tr><td>≤2400</td><td class="c">92</td><td class="c">102</td></tr>
+              <tr><td>≤2500</td><td class="c">94</td><td class="c">104</td></tr>
+              <tr><td>≤2600</td><td class="c">96</td><td class="c">106</td><td class="c" rowspan="5">229</td></tr>
+              <tr><td>≤2700</td><td class="c">100</td><td class="c">110</td></tr>
+              <tr><td>≤2800</td><td class="c">102</td><td class="c">112</td></tr>
+              <tr><td>≤2900</td><td class="c">104</td><td class="c">114</td></tr>
+              <tr><td>≤3000</td><td class="c">106</td><td class="c">116</td></tr>
+              <tr><td>≤3500</td><td class="c">115</td><td class="c">125</td><td class="c">255</td></tr>
+              <tr><td>3.5–6kg</td><td class="c">—</td><td class="c">500g/档<br>每 500g +12 元</td><td class="c">500g/档<br>每 500g +12 元</td><td class="c">500g/档<br>每 500g +26 元</td></tr>
+              <tr><td>6–30kg</td><td class="c">—</td><td class="c">500g/档<br>每 500g +12 元</td><td class="c">500g/档<br>每 500g +12 元</td><td class="c">1kg/档<br>每 1kg +40 元</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="muted" style="margin-top:9px">顺丰订单金额超 1000 元额外收取 0.5% 保价费；偏远地区附加费：中通/韵达内蒙古/青海/甘肃 3.5 元/kg、海南/宁夏/新疆/西藏 12 元/kg；顺丰黑龙江/吉林/内蒙古/青海/云南 5 元/kg、新疆/西藏 20 元/kg。</div>
       </div>
     </div>
-    <div class="grid2">
-      <div class="card"><h3>毛利敏感性（到岸 ¥12 + 平台与支付 ¥2/件）</h3>
-        <div class="tbl-wrap"><table class="compact"><thead><tr><th>目标毛利率</th><th>定价下限</th><th>单件毛利</th><th>判断</th></tr></thead><tbody><tr><td class="c"><strong>30%</strong></td><td class="c num">¥17.6</td><td class="c num">¥3.6</td><td class="c">价差空间不足，需靠组合装提客单</td></tr><tr><td class="c"><strong>40%</strong></td><td class="c num">¥18.8</td><td class="c num">¥4.8</td><td class="c">可接受，但需同款比价支持</td></tr><tr><td class="c"><strong>50%</strong></td><td class="c num">¥20.0</td><td class="c num">¥6.0</td><td class="c">可接受，但需同款比价支持</td></tr><tr><td class="c"><strong>60%</strong></td><td class="c num">¥21.2</td><td class="c num">¥7.2</td><td class="c">高毛利诉求，需品牌溢价或稀缺性支撑</td></tr></tbody></table></div>
-        <p class="muted" style="margin-top:9px">定价上限由国内同款价决定，不由毛利目标决定。目标毛利率应随品类竞争度反向调整，而非统一设定。</p>
+  </section>
+
+  <section class="panel" id="t6">
+    <div class="sec">
+      <div class="sec-head"><h2>合作与赋能</h2><span class="en">Partnership & Enablement</span><span class="tag gold">对外宣讲</span></div>
+
+      <div class="card">
+        <h3>三种参与方式</h3>
+        <div class="grid3">
+          <div class="mini-card">
+            <div class="m-t">🏪 自营授权店铺</div>
+            <div class="m-d">以授权身份运营自有店铺，共享月度清单与统一模板，系统辅助上下架、标题标签、价格库存同步，总部提供供给与履约能力背书。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">🤝 分销伙伴</div>
+            <div class="m-d">按准入标准合作，共享日本供给与履约能力；分佣结算规则清晰，月度对账、考核与清退机制明确。</div>
+          </div>
+          <div class="mini-card">
+            <div class="m-t">📦 全案托管</div>
+            <div class="m-d">由专业团队完成选品、上架、采购、履约与客服全流程运营，适合希望省心经营的合作方。</div>
+          </div>
+        </div>
       </div>
-      <div class="card"><h3>周转与滞销阈值</h3>
+
+      <div class="card">
+        <h3>数字化对接能力清单</h3>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th style="width:170px">能力模块</th><th>对接对象</th><th>覆盖流程节点</th><th>价值</th></tr></thead>
+            <tbody>
+              <tr><td><b>① 货源清单数据对接</b></td><td>Trust 月度特价清单</td><td>选品定款①、日本采购④</td><td>清单自动解析为 SKU 主数据，箱规、日期与价格实时同步，防超卖错价</td></tr>
+              <tr><td><b>② 闲鱼平台 API</b></td><td>闲鱼店铺</td><td>商品上架②、客服接单③、国内配送⑨</td><td>订单/支付/物流单号自动回传，异常单告警，评价售后同步</td></tr>
+              <tr><td><b>③ 店铺自动化</b></td><td>自营授权店铺</td><td>商品上架②、定价改价</td><td>批量上下架、模板化标题标签、价格库存同步、下单后自动改价</td></tr>
+              <tr><td><b>④ 运营数据后台</b></td><td>双区经营看板</td><td>全链路数据汇总</td><td>单量、动销、毛利、结算统一入库，按类目/SKU/店铺三维拆解</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="alert gold" style="margin-top:12px">
+          <div class="a-t">🎯 数字化原则</div>
+          凡是可标准化的数据流转一律走接口：清单数据、商品数据、订单支付、物流单号、库存价格、异常告警、售后状态。人工聚焦需要判断与实物的节点——选品判断、批次复检、拆零组包、清关查验与客户沟通，做到「系统跑数据、人做决策」。
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>合作支持清单</h3>
         <ul class="check">
-          <li><strong>21 天动销率 ≥ 40%</strong>：进入补货评估；单 SKU 补货 ≤3 箱。</li>
-          <li><strong>21 天动销率 15%–40%</strong>：不补货，改组合装 / 换主图 / 调价，再观察 14 天。</li>
-          <li><strong>21 天动销率 &lt; 15%</strong>：停止曝光，进入清仓池，不计入下期货盘。</li>
-          <li><strong>保质期剩余 &lt; 2/3</strong>：禁止新批次下单；已在库商品进入优先动销清单。</li>
-          <li><strong>单 SKU 库存周转 &gt; 60 天</strong>：触发滞销复盘，核减该品类下期配额。</li>
+          <li>共享 Trust 月度特价清单与选品池，持续更新类目、箱规与价格带</li>
+          <li>统一商品模板、标题标签与详情页规范，降低内容门槛</li>
+          <li>日本侧批发采购、到仓复检、仓储与拆零组包履约能力开放</li>
+          <li>物流渠道、清关与代缴税方案支持</li>
+          <li>客服话术库与常见问题处理流程输出</li>
+          <li>API 接口与自动化工具接入支持，减少重复手工操作</li>
+          <li>授权店铺履约质量抽检，保障整体服务标准</li>
+          <li>数据后台按类目、SKU、店铺三维拆解，辅助经营决策</li>
         </ul>
-        <div class="alert red" style="margin-top:10px"><div class="a-t">◆ 现金流纪律</div>首单货款 + 国际运费 + 税费 + 国内履约须<strong>整体打包预算</strong>，按 1.6–1.8 倍货值准备资金，避免「货到港但没钱清关」。</div>
       </div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p7">
-  <div class="sec"><div class="sec-head"><h2>全链路流程</h2><span class="en">End-to-End Flow</span><span class="tag green">10 步 · API 标记</span></div>
-    <div class="card"><h3>链路鸟瞰</h3>
-      <div class="flow"><div class="fnode "><div class="seq">1</div><div class="t">清单接入</div><div class="d">月度 PDF / 表格解析</div><div class="api full">API 可对接</div></div><div class="fnode "><div class="seq">2</div><div class="t">主数据建档</div><div class="d">JAN / 箱规 / 图片 / 中文品名</div><div class="api full">API 可对接</div></div><div class="fnode hl"><div class="seq">3</div><div class="t">合规打标</div><div class="d">A/B/C/D 分级 · 一票否决</div><div class="api part">部分 API</div></div><div class="fnode "><div class="seq">4</div><div class="t">选品定款</div><div class="d">三锚点定价 · 首单池筛选</div><div class="api full">API 可对接</div></div><div class="fnode hl"><div class="seq">5</div><div class="t">整箱下单</div><div class="d">按箱采购 · 出口单证</div><div class="api part">部分 API</div></div><div class="fnode "><div class="seq">6</div><div class="t">报关清关</div><div class="d">一般贸易 · 中文标签</div><div class="api part">部分 API</div></div><div class="fnode "><div class="seq">7</div><div class="t">到仓验收</div><div class="d">批次 / 数量 / 保质期复核</div><div class="api part">部分 API</div></div><div class="fnode "><div class="seq">8</div><div class="t">拆零组包</div><div class="d">组合装 · 二次包装 · 上架模板</div><div class="api part">部分 API</div></div><div class="fnode "><div class="seq">9</div><div class="t">上架与客服</div><div class="d">店铺发布 · 售前答疑 · 订单</div><div class="api full">API 可对接</div></div><div class="fnode svc"><div class="seq">10</div><div class="t">履约与补货</div><div class="d">国内配送 · 售后 · 动销看板</div><div class="api full">API 可对接</div></div></div>
-      <div class="legend"><span><i style="background:var(--green-bg);border:1px solid var(--green-line)"></i>API 可对接：主流程系统化完成</span>
-        <span><i style="background:var(--amber-bg);border:1px solid var(--amber-line)"></i>部分 API：数据自动流转 + 人工判断 / 实物作业</span>
-        <span><i style="background:var(--gold-bg);border:1px solid var(--gold-line)"></i>关键闸门：合规打标与整箱下单</span></div>
-    </div>
-    <div class="card"><h3>逐步拆解与 API 对接点</h3><div class="step "><div class="s-n">1</div><div class="s-c"><div class="s-t">清单接入<span class="who">货源方</span><span class="api full">API 可对接</span></div><div class="s-d">PDF / Excel 解析 → SKU 结构化（JAN、商品名、入数、定価、単価、备注标记） → 差异比对上月清单</div><div class="s-api "><b>对接点：</b>清单解析服务、版本差异 API、SKU 主库写入</div></div></div><div class="step "><div class="s-n">2</div><div class="s-c"><div class="s-t">主数据建档<span class="who">技术 + 运营</span><span class="api full">API 可对接</span></div><div class="s-d">补齐中文品名、品牌、规格、单件重量、箱规、图片；无 JAN / OPEN / ★ 项进入待确认队列</div><div class="s-api "><b>对接点：</b>商品主数据 API、图片库、待确认工单</div></div></div><div class="step "><div class="s-n">3</div><div class="s-c"><div class="s-t">合规打标<span class="who">合规岗</span><span class="api part">部分 API</span></div><div class="s-d">逐 SKU 走完五级判定 SOP，出具 A/B/C/D 等级与缺失资料清单；系统对未打标 SKU 硬拦截</div><div class="s-api amber"><b>对接点：</b>合规主数据字段、审核流、上架前置校验</div></div></div><div class="step cust"><div class="s-n">4</div><div class="s-c"><div class="s-t">选品定款<span class="who">运营</span><span class="api full">API 可对接</span></div><div class="s-d">三锚点定价法计算有效定价区；按动销潜力与合规等级生成首单池与候补池</div><div class="s-api "><b>对接点：</b>比价数据抓取、定价引擎、首单池生成</div></div></div><div class="step "><div class="s-n">5</div><div class="s-c"><div class="s-t">整箱下单<span class="who">采购</span><span class="api part">部分 API</span></div><div class="s-d">按箱向 Trust 下单，取得 invoice / packing list / 原产地等出口单证，确认批次与保质期</div><div class="s-api amber"><b>对接点：</b>采购单、单证归档、供应商接口（如有）</div></div></div><div class="step "><div class="s-n">6</div><div class="s-c"><div class="s-t">报关清关<span class="who">进口主体 + 报关行</span><span class="api part">部分 API</span></div><div class="s-d">一般贸易申报、缴税、中文标签加贴方案落地；化妆品 / 食品按归类补齐注册备案</div><div class="s-api amber"><b>对接点：</b>报关状态回传、税费台账、标签版本管理</div></div></div><div class="step "><div class="s-n">7</div><div class="s-c"><div class="s-t">到仓验收<span class="who">仓内</span><span class="api part">部分 API</span></div><div class="s-d">核对批次、数量、破损、生产日期与剩余可售期；异常按货源方补填规则发起工单</div><div class="s-api amber"><b>对接点：</b>验收单、批次库存、异常工单</div></div></div><div class="step "><div class="s-n">8</div><div class="s-c"><div class="s-t">拆零组包<span class="who">仓内</span><span class="api part">部分 API</span></div><div class="s-d">按组合装规则二次包装、称重、生成实际单件履约成本并回写成本模型</div><div class="s-api amber"><b>对接点：</b>BOM / 组合装主数据、成本回写</div></div></div><div class="step cust"><div class="s-n">9</div><div class="s-c"><div class="s-t">上架与客服<span class="who">自营授权店铺</span><span class="api full">API 可对接</span></div><div class="s-d">统一标题模板、图片与描述；系统同步库存与价格；客服按标准话术处理售前与批次差异咨询</div><div class="s-api "><b>对接点：</b>商品发布 API、库存价格同步、客服话术库</div></div></div><div class="step svc"><div class="s-n">10</div><div class="s-c"><div class="s-t">履约与补货<span class="who">物流 + 运营</span><span class="api full">API 可对接</span></div><div class="s-d">国内配送、签收与售后；动销看板按 21 天阈值自动触发补货 / 调价 / 清仓建议</div><div class="s-api "><b>对接点：</b>订单与物流 API、动销看板、补货触发器</div></div></div></div>
-    <div class="card"><h3>数字化对接清单（可复制）</h3>
-      <div class="copy-block"><button class="copy-btn" data-copy="api_list">复制清单</button>
-        <div class="h4">接口与人工边界</div><div class="body" id="api_list">【API 数字化对接清单】
-可全量系统化：
-· 清单解析与版本差异比对（PDF/Excel → SKU 主数据）
-· 商品主数据建档、图片库、中文品名模板
-· 三锚点定价计算、有效定价区判定、首单池生成
-· 商品发布、标题描述模板、库存与价格多店同步
-· 订单归集、国内物流轨迹回传、售后工单
-· 动销看板、21 天阈值触发、补货 / 调价 / 清仓建议
-需人工判断 + 数据辅助（部分 API）：
-· 产品属性归类与 A/B/C/D 合规打标（人工判定，系统记录与拦截）
-· 采购下单与出口单证核验（人工确认，系统归档）
-· 报关清关状态与税费台账（外部回传，人工复核）
-· 到仓验收、破损与保质期复核（实物作业）
-· 组合装 BOM 与二次包装（实物作业，系统回写成本）
-原则：数据自动流转，人工只处理「资质判断」与「实物作业」两类节点。</div></div>
-      <div class="alert blue"><div class="a-t">◆ 与 eco-ring 流程的关键差别</div>
-        二手代购链路是「先有订单、再采购」；本链路是<strong>「先合规分级、再整箱采购、最后才有订单」</strong>。因此系统必须新增两个母版没有的能力：<strong>① 合规打标作为上架前置硬校验；② 批次库存 + 动销阈值驱动的补货决策</strong>。缺了这两个，整箱模式会直接退化成压货。</div>
-    </div>
-  </div>
-</section>
-<section class="panel" id="p8">
-  <div class="sec"><div class="sec-head"><h2>落地与协同</h2><span class="en">Execution</span><span class="tag gold">90 天 · 可验收</span></div>
-    <div class="card"><h3>协同原则：一条主线、两端分工、一个闸门</h3>
-      <div class="gate">
-        <div class="g"><div class="gt">一条主线</div><div class="gd2">以 SKU 主数据为唯一主线：清单解析、合规打标、成本测算、上架、库存、动销、补货全部挂在同一份主数据上，杜绝多表口径不一。</div></div>
-        <div class="g"><div class="gt">两端分工</div><div class="gd2">日本侧负责「拿得到货、拿得全资料、出得了口」；中国侧负责「进得合法、上架合规、卖得动、周转得住」。</div></div>
-        <div class="g"><div class="gt">一个闸门</div><div class="gd2">合规岗拥有一票否决权，且以系统前置校验落地 —— 未打标即不生成上架任务，不依赖人工记忆或口头放行。</div></div>
+
+      <div class="card">
+        <h3>常见问题</h3>
+        <div class="faq"><div class="q">Trust 的货源有什么特点？</div><div class="a">株式会社 Trust 是日本专注库存收购与处置的企业，以月度特价清单形式提供全新品牌库存与尾货，按箱报价、日本境内运费内含，商品带 JAN 编码、箱规与参考价。采购流程为按清单选款后整箱下单，价格与批次清晰可控。</div></div>
+        <div class="faq"><div class="q">整体需要多久才能收到商品？</div><div class="a">整体时效 7–15 天，受日本发货与国际物流影响；到仓直发模式最快 3–5 天。海关抽查与节假日会影响清关时效，客服会在关键节点主动同步。</div></div>
+        <div class="faq"><div class="q">运费为什么到仓后还要补差？</div><div class="a">商品页面标注的预付运费为定金性质，国际运费按实际重量结算。商品到日本仓后客服会发送实际重量并联系支付运费；额外包装预估 50g–500g，出库后按实际重量退款。</div></div>
+        <div class="faq"><div class="q">商品包装批次不同可以退吗？</div><div class="a">品牌库存商品的包装批次差异、细微色差不视为质量问题；图片由商品方提供，实物与描述一致即不支持无理由退货。如仓库检查发现错发漏发，或签收 24 小时内确认属仓库检查失误，可全额退款且退货物流费由本店承担。</div></div>
+        <div class="faq"><div class="q">仓储超期会怎样？</div><div class="a">抵达日本仓后享 60 天免费仓储；超期进入 30 天有偿保管期，按每单 2 元/天计费；超存 90 天将自动选择无物流发货。</div></div>
+        <div class="faq"><div class="q">哪些环节可以自动化，哪些必须人工？</div><div class="a">清单解析、商品数据同步、批量上下架、价格库存同步、订单与物流单号回传、异常告警与售后状态同步由 API 自动完成；整箱采购、批次复检、拆零组包、清关查验与客户沟通保留人工，确保品质与服务可控。</div></div>
       </div>
-      
-<div class="org-top"><div class="org-gm">项目负责人 · 单线决策</div></div>
-<div class="org-cols">
-  <div class="org-col jp"><div class="hd">日本侧 · 货源与出口<small>株式会社 Trust 对接 / 单证 / 出口</small></div><div class="org-body">
-    <div class="unit"><div class="u-h">货源对接组 <span class="pill">商务</span></div><ul>
-      <li>月度清单获取与价格 / 在库变动跟踪</li><li>12 项资料索取、★ / OPEN / 混装含义确认</li><li>按箱下单、锁货优先级与交期管理</li></ul></div>
-    <div class="unit"><div class="u-h">出口与单证组 <span class="pill">履约</span></div><ul>
-      <li>Invoice / Packing List / 原产地证明</li><li>箱重箱规、批次与保质期信息回传</li><li>破损、短缺、期限问题的补填交涉</li></ul></div>
-  </div></div>
-  <div class="org-col cn"><div class="hd">中国侧 · 合规 / 进口 / 运营<small>四组协同，一条数据主线</small></div><div class="org-body">
-    <div class="unit"><div class="u-h">合规与进口组 <span class="pill">一票否决</span></div><ul>
-      <li>产品属性归类、A/B/C/D 分级与上架硬拦截</li><li>一般贸易报关、中文标签、注册 / 备案路径</li><li>经营主体资质、标签版本与法规更新跟踪</li></ul></div>
-    <div class="unit"><div class="u-h">技术与数据组 <span class="pill">系统化</span></div><ul>
-      <li>清单解析、SKU 主数据、定价引擎</li><li>发布 / 库存 / 价格多店同步、动销看板</li><li>补货触发器、成本模型参数维护</li></ul></div>
-    <div class="unit"><div class="u-h">运营与店铺组 <span class="pill">增长</span></div><ul>
-      <li>自营授权店铺上架、定价、内容与客服</li><li>分销伙伴统一货盘与价格体系管理</li><li>组合装设计、动销复盘与清仓执行</li></ul></div>
-    <div class="unit"><div class="u-h">仓配与售后组 <span class="pill">履约</span></div><ul>
-      <li>到仓验收、批次登记、保质期管理</li><li>拆零组包、二次包装、国内配送</li><li>退换、破损补发与批次差异话术</li></ul></div>
-  </div></div>
-</div>
-    </div>
-    <div class="card"><h3>90 天节奏与阶段验收</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>阶段</th><th>核心动作</th><th>验收标准（直接可判定）</th></tr></thead><tbody><tr><td><strong>阶段一 · 0–30 天</strong><br><span class="muted">合规闭环 + 最小验证</span></td><td>完成 12 项资料索取（P0 优先）、产品属性归类与 A/B/C/D 全量打标；确定一般贸易进口主体与报关行；9 个 SKU 各 1 箱首单到仓。</td><td>① P0 资料书面回函齐全　② 152 SKU 100% 完成合规打标　③ 首单实际到岸成本表出具　④ 首批商品合法上架</td></tr><tr><td><strong>阶段二 · 31–60 天</strong><br><span class="muted">动销验证 + 模型校准</span></td><td>跑通 21 天动销阈值；用真实货代 / 报关报价替换全部占位参数；验证组合装拆零的单件经济性。</td><td>① 21 天动销率报表可自动生成　② 成本模型零占位参数　③ 至少 3 个 SKU 达到补货线　④ 滞销 SKU 已进清仓池</td></tr><tr><td><strong>阶段三 · 61–90 天</strong><br><span class="muted">受控放量 + 分销复制</span></td><td>按动销数据扩至约 40 个 A/B 级 SKU；打通分销伙伴统一货盘；C/D 级单独立项评估一般贸易资质路径。</td><td>① 单 SKU 补货 ≤3 箱纪律执行　② 库存周转 ≤60 天　③ 分销价格体系统一　④ C 级专项资质路线图输出</td></tr></tbody></table></div>
-    </div>
-    <div class="card"><h3>整体验收标准</h3>
-      <div class="tbl-wrap"><table class="compact"><thead><tr><th>维度</th><th>验收条件</th><th>判定方式</th></tr></thead><tbody><tr><td><strong>合规</strong></td><td>152 SKU 全部完成 A/B/C/D 打标；未打标 SKU 上架任务数 = 0</td><td class="c"><span class="pill b">系统硬校验</span></td></tr><tr><td><strong>资料</strong></td><td>P0 八项书面回函归档；IP 授权链与化妆品全成分可追溯</td><td class="c"><span class="pill b">合规岗签核</span></td></tr><tr><td><strong>成本</strong></td><td>到岸成本模型零占位参数，实算与测算偏差 ≤10%</td><td class="c"><span class="pill b">财务复核</span></td></tr><tr><td><strong>动销</strong></td><td>首单 21 天整体动销率 ≥40%，滞销 SKU 已进清仓池</td><td class="c"><span class="pill b">动销看板</span></td></tr><tr><td><strong>定价</strong></td><td>每个在售 SKU 均留存三锚点定价依据截图与计算表</td><td class="c"><span class="pill b">运营抽检</span></td></tr><tr><td><strong>资金</strong></td><td>单 SKU 补货 ≤3 箱；库存周转 ≤60 天；无超预算压货</td><td class="c"><span class="pill b">采购台账</span></td></tr><tr><td><strong>系统</strong></td><td>清单到店 T+1；库存价格多店同步；补货触发器自动运行</td><td class="c"><span class="pill b">技术验收</span></td></tr></tbody></table></div>
-    </div>
-    <div class="card"><h3>常见问题</h3><div class="faq"><div class="q">这份清单最诱人的 0.04 折商品为什么不做？</div><div class="a">因为折扣是用「参考/定価」算出来的，而定価多为白牌建议零售价、无公开成交依据；同时这类商品几乎全是化妆品，一般贸易下需逐项注册 / 备案与中文标签。价格优势与合规成本同时出现，净空间并不成立。</div></div><div class="faq"><div class="q">能不能先用跨境零售进口或个人包裹小批量试？</div><div class="a">不能用于「进货再转卖」。跨境零售进口商品明确仅限消费者个人自用、不得再次销售，且需真实消费者订单与三单对碰；个人邮递物品须自用合理数量，整箱同质商品超限值须按货物报关。试单也应走一般贸易。</div></div><div class="faq"><div class="q">为什么首批只下 9 个 SKU，会不会太保守？</div><div class="a">首单目标不是赚钱，是验证三段链路：真实到岸成本、合法上架流程、21 天动销速度。这三项任一未验证就放量，152 个 SKU 会同时放大库存与合规风险。验证通过后阶段三受控扩至约 40 个。</div></div><div class="faq"><div class="q">贴纸类 800 件一箱怎么卖得掉？</div><div class="a">不做单件销售，全部按 10 / 20 / 50 件组合装拆零，或作为主力款赠品。单件国内快递可能超过 ¥4.15 的货值本身，不组合必亏。</div></div><div class="faq"><div class="q">IP 周边完全不能碰吗？</div><div class="a">不是永久排除，而是首期不下单。需要拿到完整授权链与正品证明、并确认中国境内销售权后再单独立项；在文件闭环前，任何 IP 商品不得进入上架池。</div></div><div class="faq"><div class="q">清单里的 ★、OPEN、无 JAN 怎么处理？</div><div class="a">统一进「待确认队列」，由系统拦截，不生成上架任务。已向货源方列入 P0 索取项；书面含义确认后再回填主数据并重新分级。</div></div><div class="faq"><div class="q">这套流程和已发布的 eco-ring 方案是什么关系？</div><div class="a">并列的两套独立业务。eco-ring 是订单驱动的单件非标中古代购，Trust 是库存驱动的整箱标品分销，库存模型、合规主体与定价逻辑都不同，不能共用同一条履约链路，但可共用店铺体系、技术中台与组织能力。</div></div></div>
-    <div class="card"><h3>对外宣讲话术（可复制）</h3>
-      <div class="copy-block"><button class="copy-btn" data-copy="pitch">复制宣讲稿</button>
-        <div class="h4">90 秒版本</div><div class="body" id="pitch">【对外宣讲 · 90 秒版本】
-我们和日本大阪的株式会社 Trust 建立了品牌库存货源合作，对方每月提供特价在库清单，覆盖 150 多个 SKU、一万多件全新品牌商品。
 
-但我们对这批货的判断不是「折扣多低」，而是「能不能合法、稳定、可复制地卖出去」。清单里金额最大的两部分 —— 白牌美妆和 IP 周边 —— 恰恰是进口合规最复杂的两部分。所以我们没有选择全量铺货，而是做了三件事：
+      <div class="card">
+        <h3>宣讲资料清单</h3>
+{copy_block('📎 可随方案一并提供的材料', '· 全流程方案宣讲册（本文件，可打印为 PDF）
+· 组织结构与专业分工说明
+· 全链路服务流程图（含 API 可对接标记）
+· 数字化对接能力清单
+· 客服话术库（运费补差 / 清关延误 / 超期提醒 / 批次差异）
+· 运费与增值服务价格表
+· 退换货规则与买前须知')}
+{copy_block('🚀 合作咨询引导话术', '我们提供从选品上架、采购履约到客服售后的完整闭环能力，货源来自日本株式会社 Trust 的月度特价库存清单，流程标准化、费用透明、节点可验收，商品与订单数据由 API 自动流转。您可以先了解 10 步服务流程与费用规则，再根据自身情况选择自营授权店铺、分销合作或全案托管方式，我们会有专属顾问为您对齐方案。')}
+      </div>
 
-第一，把 152 个 SKU 按中国进口与平台规则做 A/B/C/D 合规分级，未打标的商品系统直接拦截，不允许上架。
-第二，用 9 个合规确定性最高的低风险 SKU、约 5,102 人民币的首单，把报关、中文标签、到岸成本、组合装拆零和 21 天动销数据全部跑通。
-第三，把清单解析、定价、库存同步、动销看板和补货触发全部系统化，人工只处理资质判断和实物作业。
+      <div class="alert green">
+        <div class="a-t">✅ 说明</div>
+        本方案为对外宣讲版 v2.0，聚焦业务流程、服务标准与合作方式。具体费用以商品页与当期价格表为准；涉及交易、退换与合规细则，以闲鱼平台规则与海关规定为准。
+      </div>
 
-这套打法的价值不在于一次进多少货，而在于把「日本尾货 → 中国合规销售」变成一条可验证、可复制、可规模化的链路。跑通之后，月度清单到店可以做到 T+1，再按动销数据受控放量。</div></div>
-      <div class="alert gold"><div class="a-t">◆ 讲的时候不要说三句话</div>
-        不要说「XX 折」「原价 XX」；不要说「走个人包裹 / 跨境免税」；不要承诺「长期稳定供货」。前者缺乏成交价依据，中者路径不合规，后者与库存买取业务的批次性相矛盾。对外统一口径：<strong>日本渠道库存价、一般贸易合规进口、批次货盘售完即止</strong>。</div>
+      <div class="foot">闲鱼 × 日本 Trust 品牌库存业务流程方案 · v2.0 对外宣讲版 · 2026-12-01</div>
     </div>
-  </div>
-</section>
-    <div class="foot">闲鱼 × 株式会社Trust 特价库存货源合作方案 v1.0 · 独立方案<br>
-      清单金额按「每 SKU 各 1 箱、含日本国内运费」口径测算；国际运费、税费与国内履约为占位参数，正式下单前须以货代与报关行实际报价替换。监管口径以主管部门与平台最新规则为准。</div>
+  </section>
+
   </main>
 </div>
-<div id="toast"></div>
+<div id="toast">已复制到剪贴板</div>
 <script>
 (function(){
-  var navs=Array.prototype.slice.call(document.querySelectorAll('.nav-item'));
-  var panels=Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  var navs=document.querySelectorAll('.nav-item');
+  var panels=document.querySelectorAll('.panel');
   function go(id){
     navs.forEach(function(n){n.classList.toggle('active',n.dataset.tab===id);});
     panels.forEach(function(p){p.classList.toggle('active',p.id===id);});
     window.scrollTo({top:0,behavior:'smooth'});
   }
   navs.forEach(function(n){n.addEventListener('click',function(){go(n.dataset.tab);});});
+
+  var toast=document.getElementById('toast');
   function showToast(msg){
-    var t=document.getElementById('toast');t.textContent=msg;t.style.opacity='1';
-    t.style.transform='translateX(-50%) translateY(0)';
-    setTimeout(function(){t.style.opacity='0';t.style.transform='translateX(-50%) translateY(20px)';},1800);
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toast._t);toast._t=setTimeout(function(){toast.classList.remove('show');},1800);
   }
-  function fallback(text){
-    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
-    document.body.appendChild(ta);ta.select();
-    try{document.execCommand('copy');showToast('已复制到剪贴板');}catch(e){showToast('复制失败，请手动选择');}
-    document.body.removeChild(ta);
-  }
-  document.querySelectorAll('.copy-btn').forEach(function(b){
-    b.addEventListener('click',function(){
-      var el=document.getElementById(b.dataset.copy);
-      if(!el)return;
-      var text=el.innerText||el.textContent;
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.closest('.copy-block');
+      var text='';
+      box.querySelectorAll('.h4,.body').forEach(function(el){text+=el.innerText+'\n';});
+      text=text.trim();
       if(navigator.clipboard&&window.isSecureContext){
-        navigator.clipboard.writeText(text).then(function(){showToast('已复制到剪贴板');}).catch(function(){fallback(text);});
+        navigator.clipboard.writeText(text).then(function(){showToast('已复制到剪贴板');})
+          .catch(function(){fallback(text);});
       }else{fallback(text);}
     });
   });
+  function fallback(text){
+    var ta=document.createElement('textarea');ta.value=text;
+    ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);
+    ta.select();
+    try{document.execCommand('copy');showToast('已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动选择');}
+    document.body.removeChild(ta);
+  }
 })();
 </script>
 </body>
