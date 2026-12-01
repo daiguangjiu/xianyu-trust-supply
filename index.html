@@ -210,6 +210,22 @@ table.compact th,table.compact td{padding:6px 9px}
   .panel:first-child{page-break-before:avoid}
   .card,.kpi,.tbl-wrap{box-shadow:none;break-inside:avoid}
 }
+
+/* 商品分析模块 */
+.bars{margin:4px 0 2px}
+.bar-row{display:grid;grid-template-columns:120px 1fr 104px;gap:10px;align-items:center;margin-bottom:9px;font-size:12px}
+.bar-row .bl{color:#3d4b5c;font-weight:600;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-track{background:#eef2f7;border-radius:5px;height:19px;overflow:hidden;border:1px solid #e3e8ef}
+.bar-fill{height:100%;border-radius:4px 0 0 4px;background:linear-gradient(90deg,#23486b,#4a7fae)}
+.bar-fill.gold{background:linear-gradient(90deg,#b8861f,#dcae4e)}
+.bar-fill.green{background:linear-gradient(90deg,#26754d,#57a97b)}
+.bar-row .bv{color:var(--muted);font-size:11.5px;text-align:right;white-space:nowrap}
+.pill{display:inline-block;font-size:10px;font-weight:700;padding:2px 7px;border-radius:4px;line-height:1.4;white-space:nowrap}
+.pill.g{background:var(--green-bg);color:var(--green);border:1px solid var(--green-line)}
+.pill.b{background:var(--blue-bg);color:var(--navy2);border:1px solid var(--blue-line)}
+.pill.a{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line)}
+.num{font-variant-numeric:tabular-nums}
+@media(max-width:900px){.bar-row{grid-template-columns:92px 1fr 82px}}
 </style>
 </head>
 <body>
@@ -237,11 +253,12 @@ table.compact th,table.compact td{padding:6px 9px}
     <div class="side-title">目录 / CONTENTS</div>
 
     <button class="nav-item active" data-tab="t1"><span class="num">01</span>项目概览</button>
-    <button class="nav-item" data-tab="t2"><span class="num">02</span>业务模式</button>
-    <button class="nav-item" data-tab="t3"><span class="num">03</span>服务流程</button>
-    <button class="nav-item" data-tab="t4"><span class="num">04</span>服务保障</button>
-    <button class="nav-item" data-tab="t5"><span class="num">05</span>费用与规则</button>
-    <button class="nav-item" data-tab="t6"><span class="num">06</span>合作赋能</button>
+    <button class="nav-item" data-tab="ta"><span class="num">02</span>商品分析</button>
+    <button class="nav-item" data-tab="t2"><span class="num">03</span>业务模式</button>
+    <button class="nav-item" data-tab="t3"><span class="num">04</span>服务流程</button>
+    <button class="nav-item" data-tab="t4"><span class="num">05</span>服务保障</button>
+    <button class="nav-item" data-tab="t5"><span class="num">06</span>费用与规则</button>
+    <button class="nav-item" data-tab="t6"><span class="num">07</span>合作赋能</button>
 
     <div class="side-foot">
       <b>使用说明</b><br>
@@ -325,6 +342,113 @@ table.compact th,table.compact td{padding:6px 9px}
         <div class="grid2" style="margin-top:12px">
           <div class="mini-card"><div class="m-t">🏪 自营授权店铺</div><div class="m-d">按授权规则运营自有店铺，使用统一模板与选品池，由系统辅助上下架与价格库存同步，享受总部供给与履约能力。</div></div>
           <div class="mini-card"><div class="m-t">🤝 分销伙伴</div><div class="m-d">按准入标准合作，共享供给与履约能力，按规则分佣对账。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="ta">
+    <div class="sec">
+      <div class="sec-head"><h2>Trust 商品分析</h2><span class="en">Assortment Analytics</span><span class="tag gold">152 SKU 结构化</span></div>
+
+      <div class="kpis">
+        <div class="kpi"><div class="v">152<em>个</em></div><div class="l">有效 SKU</div></div>
+        <div class="kpi"><div class="v">12,242<em>件</em></div><div class="l">全量件数</div></div>
+        <div class="kpi"><div class="v">¥35–1,099</div><div class="l">单价区间 (JPY)</div></div>
+        <div class="kpi"><div class="v">¥399<em>JPY</em></div><div class="l">单价中位数</div></div>
+        <div class="kpi"><div class="v">12–800<em>件</em></div><div class="l">箱规区间</div></div>
+        <div class="kpi"><div class="v">¥143,061<em>CNY</em></div><div class="l">全量货值</div></div>
+      </div>
+
+      <div class="card">
+        <h3>品类金额结构（整箱货值 · 折合 CNY）</h3>
+        <div class="bars"><div class="bar-row"><div class="bl">美妆护肤</div><div class="bar-track"><div class="bar-fill " style="width:100%"></div></div><div class="bv">105 SKU · ¥92,682</div></div>
+<div class="bar-row"><div class="bl">文具/玩具/贴纸</div><div class="bar-track"><div class="bar-fill " style="width:28%"></div></div><div class="bv">13 SKU · ¥25,980</div></div>
+<div class="bar-row"><div class="bl">其他</div><div class="bar-track"><div class="bar-fill " style="width:8%"></div></div><div class="bv">7 SKU · ¥7,792</div></div>
+<div class="bar-row"><div class="bl">毛巾/服饰</div><div class="bar-track"><div class="bar-fill " style="width:6%"></div></div><div class="bv">5 SKU · ¥5,685</div></div>
+<div class="bar-row"><div class="bl">洗护发</div><div class="bar-track"><div class="bar-fill " style="width:4%"></div></div><div class="bv">9 SKU · ¥3,641</div></div>
+<div class="bar-row"><div class="bl">家居清洁</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">8 SKU · ¥3,229</div></div>
+<div class="bar-row"><div class="bl">口腔/剃须</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">2 SKU · ¥2,391</div></div>
+<div class="bar-row"><div class="bl">厨房/刀具</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">1 SKU · ¥901</div></div>
+<div class="bar-row"><div class="bl">健康/医药部外品</div><div class="bar-track"><div class="bar-fill " style="width:3%"></div></div><div class="bv">2 SKU · ¥760</div></div></div>
+        <p class="muted" style="margin-top:10px">美妆护肤以 105 个 SKU 占据 <strong>64.8% 金额</strong>，是本清单的绝对重心；文具 / 玩具 / 贴纸 SKU 数少，但件数与箱规大，适合做组合装引流。</p>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>单价带分布（SKU 数）</h3>
+          <div class="bars"><div class="bar-row"><div class="bl">¥1–99</div><div class="bar-track"><div class="bar-fill gold" style="width:32%"></div></div><div class="bv">11 SKU</div></div>
+<div class="bar-row"><div class="bl">¥100–199</div><div class="bar-track"><div class="bar-fill gold" style="width:59%"></div></div><div class="bv">20 SKU</div></div>
+<div class="bar-row"><div class="bl">¥200–299</div><div class="bar-track"><div class="bar-fill gold" style="width:65%"></div></div><div class="bv">22 SKU</div></div>
+<div class="bar-row"><div class="bl">¥300–399</div><div class="bar-track"><div class="bar-fill gold" style="width:94%"></div></div><div class="bv">32 SKU</div></div>
+<div class="bar-row"><div class="bl">¥400–499</div><div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div><div class="bv">34 SKU</div></div>
+<div class="bar-row"><div class="bl">¥500–699</div><div class="bar-track"><div class="bar-fill gold" style="width:71%"></div></div><div class="bv">24 SKU</div></div>
+<div class="bar-row"><div class="bl">¥700–999</div><div class="bar-track"><div class="bar-fill gold" style="width:18%"></div></div><div class="bv">6 SKU</div></div>
+<div class="bar-row"><div class="bl">¥1,000+</div><div class="bar-track"><div class="bar-fill gold" style="width:9%"></div></div><div class="bv">3 SKU</div></div></div>
+          <p class="muted">单价中位 ¥399、均值 ¥402.9，<strong>¥300–699 区间占 90 个 SKU</strong>，是主力价格带。</p>
+        </div>
+        <div class="card">
+          <h3>品类资金分布（每 SKU 各 1 箱）</h3>
+          <div class="tbl-wrap"><table class="compact num">
+            <thead><tr><th>品类</th><th class="c">SKU</th><th class="c">件数</th><th class="c">货值 JPY</th><th class="c">折合 CNY</th><th class="c">占比</th></tr></thead>
+            <tbody><tr><td>美妆护肤</td><td class="c num">105</td><td class="c num">5,430</td><td class="c num">¥2,210,190</td><td class="c num">¥92,682</td><td class="c num"><strong>64.8%</strong></td></tr><tr><td>文具/玩具/贴纸</td><td class="c num">13</td><td class="c num">4,664</td><td class="c num">¥619,536</td><td class="c num">¥25,980</td><td class="c num"><strong>18.2%</strong></td></tr><tr><td>其他</td><td class="c num">7</td><td class="c num">660</td><td class="c num">¥185,820</td><td class="c num">¥7,792</td><td class="c num"><strong>5.4%</strong></td></tr><tr><td>毛巾/服饰</td><td class="c num">5</td><td class="c num">424</td><td class="c num">¥135,576</td><td class="c num">¥5,685</td><td class="c num"><strong>4.0%</strong></td></tr><tr><td>洗护发</td><td class="c num">9</td><td class="c num">202</td><td class="c num">¥86,822</td><td class="c num">¥3,641</td><td class="c num"><strong>2.5%</strong></td></tr><tr><td>家居清洁</td><td class="c num">8</td><td class="c num">448</td><td class="c num">¥76,992</td><td class="c num">¥3,229</td><td class="c num"><strong>2.3%</strong></td></tr><tr><td>口腔/剃须</td><td class="c num">2</td><td class="c num">132</td><td class="c num">¥57,024</td><td class="c num">¥2,391</td><td class="c num"><strong>1.7%</strong></td></tr><tr><td>厨房/刀具</td><td class="c num">1</td><td class="c num">108</td><td class="c num">¥21,492</td><td class="c num">¥901</td><td class="c num"><strong>0.6%</strong></td></tr><tr><td>健康/医药部外品</td><td class="c num">2</td><td class="c num">174</td><td class="c num">¥18,114</td><td class="c num">¥760</td><td class="c num"><strong>0.5%</strong></td></tr><tr class="grp"><td>合计</td><td class="c num">152</td><td class="c num">12,242</td><td class="c num">¥3,411,566</td><td class="c num">¥143,061</td><td class="c num">100%</td></tr></tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>四大重点货盘</h3>
+        <div class="grid2">
+          <div class="mini-card"><div class="m-t">① 美妆护肤 · 主力池</div><div class="m-d">105 个 SKU，中位单价 ¥429 JPY，覆盖精华、面霜、面膜、防晒等。品牌与白牌并存，价格带宽，适合按价格带分层铺货；重点 SKU 逐项核对成分与中文标签。</div></div>
+          <div class="mini-card"><div class="m-t">② 文具 / 贴纸 · 引流池</div><div class="m-d">13 个 SKU 却占 <strong>38.1% 件数</strong>（4,664 件），箱规 192–800 件、单价 ¥99–399。以 10 / 20 / 50 件组合装拆零，承担拉新与赠品角色。</div></div>
+          <div class="mini-card"><div class="m-t">③ 家居清洁 · 信任池</div><div class="m-d">ファブリーズ、JOY、ダニクリン 等国际品牌，中位单价 ¥149 JPY，国内认知度高、比价透明，容易建立买家信任并带动复购。</div></div>
+          <div class="mini-card"><div class="m-t">④ 毛巾 / 服饰 · 稳销池</div><div class="m-d">TR 系列酒店毛巾与浴巾，箱规 24–120 件、中位单价 ¥299，规格清晰、售后简单，适合按 2–3 件套装提客单。</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>代表 SKU 速览</h3>
+        <div class="tbl-wrap"><table class="compact num">
+          <thead><tr><th class="c">No</th><th>JAN</th><th>商品（原文节选）</th><th class="c">品类</th><th class="c">箱规</th><th class="c">単価</th><th class="c">箱额 CNY</th><th class="c">定位</th></tr></thead>
+          <tbody><tr><td class="c num">1</td><td class="num">4987176100276</td><td>パンテーン モイストスムースケア コンディショナー 詰め替え 300g</td><td class="c">洗护发</td><td class="c num">48</td><td class="c num">¥169</td><td class="c num">¥340</td><td class="c"><span class="pill b">国际日化</span></td></tr><tr><td class="c num">5</td><td class="num">4902430645027</td><td>ファブリーズ おそうじエイド ハウスダストをまとめて固めるスプレー リネンの香り つめかえ用</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥149</td><td class="c num">¥300</td><td class="c"><span class="pill b">国际日化</span></td></tr><tr><td class="c num">7</td><td class="num">4987176061485</td><td>JOY 食器洗剤スプレー 海外パッケージ リフレッシングライム　375ml</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥149</td><td class="c num">¥300</td><td class="c"><span class="pill b">国际日化</span></td></tr><tr><td class="c num">8</td><td class="num">4987176061508</td><td>JOY 食器洗剤スプレー 海外パッケージ フレッシュ&amp;ライト 375ml</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥149</td><td class="c num">¥300</td><td class="c"><span class="pill b">国际日化</span></td></tr><tr><td class="c num">10</td><td class="num">4571497810299</td><td>ウィルトール ボタニカル 抗菌除菌ミストスプレー300ml</td><td class="c">家居清洁</td><td class="c num">40</td><td class="c num">¥99</td><td class="c num">¥166</td><td class="c"><span class="pill b">清洁除菌</span></td></tr><tr><td class="c num">41</td><td class="num">4968909057920</td><td>ダニクリン　食品保存用袋3枚入り</td><td class="c">家居清洁</td><td class="c num">48</td><td class="c num">¥129</td><td class="c num">¥260</td><td class="c"><span class="pill g">家居杂货</span></td></tr><tr><td class="c num">42</td><td class="num">4533213682504</td><td>ファイナルシャイン お風呂の鏡用ウロコクラッシャー</td><td class="c">家居清洁</td><td class="c num">72</td><td class="c num">¥199</td><td class="c num">¥601</td><td class="c"><span class="pill b">清洁用品</span></td></tr><tr><td class="c num">44</td><td class="num">4573221370727</td><td>TR-06フェイスタオル(新)　（モカ2+白1+ネイビー2)×20</td><td class="c">毛巾/服饰</td><td class="c num">100</td><td class="c num">¥199</td><td class="c num">¥834</td><td class="c"><span class="pill g">毛巾织品</span></td></tr><tr><td class="c num">45</td><td class="num">4573221371359</td><td>TR-07バスタオル(新)　（モカ3+白2)×16</td><td class="c">毛巾/服饰</td><td class="c num">80</td><td class="c num">¥399</td><td class="c num">¥1,339</td><td class="c"><span class="pill g">毛巾织品</span></td></tr><tr><td class="c num">46</td><td class="num">4573221372509</td><td>TR-08 #バスタオルもういらないHOTEL TOWEL</td><td class="c">毛巾/服饰</td><td class="c num">100</td><td class="c num">¥239</td><td class="c num">¥1,002</td><td class="c"><span class="pill g">毛巾织品</span></td></tr><tr><td class="c num">59</td><td class="num">3701129814420</td><td>BIODERMA(ビオデルマ) サンシビオ エイチツーオー H2O ヴィクトリア・ベッカムD</td><td class="c">其他</td><td class="c num">36</td><td class="c num">¥1,099</td><td class="c num">¥1,659</td><td class="c"><span class="pill b">个护清洁</span></td></tr><tr><td class="c num">143</td><td class="num">なし</td><td>TR-11　動物おしりシール　6種</td><td class="c">文具/玩具/贴纸</td><td class="c num">720</td><td class="c num">¥99</td><td class="c num">¥2,989</td><td class="c"><span class="pill a">组合装引流</span></td></tr><tr><td class="c num">144</td><td class="num">なし</td><td>TR-12　アニマルおしりシール　8種</td><td class="c">文具/玩具/贴纸</td><td class="c num">800</td><td class="c num">¥99</td><td class="c num">¥3,321</td><td class="c"><span class="pill a">组合装引流</span></td></tr><tr><td class="c num">145</td><td class="num">3975062682587</td><td>TR-15　クリスタルシール 12種</td><td class="c">文具/玩具/贴纸</td><td class="c num">720</td><td class="c num">¥109</td><td class="c num">¥3,291</td><td class="c"><span class="pill a">组合装引流</span></td></tr><tr><td class="c num">151</td><td class="num">6974451441306</td><td>アニマル シール帳 A7サイズ 4種アソート</td><td class="c">文具/玩具/贴纸</td><td class="c num">192</td><td class="c num">¥299</td><td class="c num">¥2,407</td><td class="c"><span class="pill a">组合装引流</span></td></tr></tbody>
+        </table></div>
+        <div class="alert blue" style="margin-top:12px">
+          <div class="a-t">📌 价格锚点说明</div>
+          清单「参考 / 定価」为供货商标注的建议零售价，不是公开市场的真实成交价。对外定价以国内同款实售价与闲鱼在售中位价为锚，避免定价虚高导致零动销；宣传中不使用「原价 / X 折」等比价表述。
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="card">
+          <h3>箱规与拆零策略</h3>
+          <div class="grid2">
+            <div class="mini-card"><div class="m-t">小箱规 12–100 件</div><div class="m-d">美妆、洗护、清洁主力款，可直接单件挂售；按 2–3 件套装提客单，控制国际运费占比。</div></div>
+            <div class="mini-card"><div class="m-t">大箱规 192–800 件</div><div class="m-d">贴纸与文具类必须拆零，按 10 / 20 / 50 件组合装发货；单件发货的国内快递成本会超过商品货值。</div></div>
+            <div class="mini-card"><div class="m-t">随机混装</div><div class="m-d">标题与详情明示「随机不指定款式」，不承诺具体花色，降低售后争议。</div></div>
+            <div class="mini-card"><div class="m-t">日期与批次</div><div class="m-d">带日期标注的商品优先动销，按批次登记并倒推可售窗口。</div></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>选品与动销逻辑</h3>
+          <ul class="check">
+            <li><strong>三锚点定价：</strong>上限＝国内同款实售价 ×0.85，参考＝闲鱼在售中位价，下限＝到岸成本 ×(1+目标毛利)；无有效价差区间的 SKU 直接淘汰。</li>
+            <li><strong>小批量验证：</strong>首单按低风险 SKU 各 1 箱下单，先跑通到岸成本、上架合规与动销数据。</li>
+            <li><strong>21 天动销率 ≥40%：</strong>进入补货评估，单 SKU 补货不超过 3 箱。</li>
+            <li><strong>21 天动销率 15%–40%：</strong>不补货，改组合装、换主图或调价，再观察 14 天。</li>
+            <li><strong>21 天动销率 &lt;15%：</strong>停止曝光，进入清仓池，不计入下一期货盘。</li>
+            <li><strong>库存周转 &gt;60 天：</strong>触发滞销复盘，核减该品类下期配额。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>数据口径</h3>
+        <div class="br">
+          <span>来源：《11月 特価品 在庫価格リスト》共 14 页</span>
+          <span>原编号 1–155，68–70 源表跳号、153 换行合并，有效 152 SKU</span>
+          <span>汇率 1 JPY = 0.041934 CNY（2026-11-30 央行中间价）</span>
+          <span>金额口径：每 SKU 各订 1 箱，含日本国内运费</span>
+          <span>不含国际运费 / 税费 / 清关费用</span>
         </div>
       </div>
     </div>
