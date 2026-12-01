@@ -225,6 +225,9 @@ table.compact th,table.compact td{padding:6px 9px}
 .pill.b{background:var(--blue-bg);color:var(--navy2);border:1px solid var(--blue-line)}
 .pill.a{background:var(--amber-bg);color:var(--amber);border:1px solid var(--amber-line)}
 .num{font-variant-numeric:tabular-nums}
+/* 全表统一边框 + 内容垂直居中 */
+table,th,td{border:1px solid #cbd7e5!important}
+th,td{vertical-align:middle!important}
 @media(max-width:900px){.bar-row{grid-template-columns:92px 1fr 82px}}
 </style>
 </head>
@@ -846,19 +849,15 @@ table.compact th,table.compact td{padding:6px 9px}
       <div class="sec-head"><h2>合作与赋能</h2><span class="en">Partnership & Enablement</span><span class="tag gold">对外宣讲</span></div>
 
       <div class="card">
-        <h3>三种参与方式</h3>
-        <div class="grid3">
+        <h3>两种参与方式</h3>
+        <div class="grid2">
           <div class="mini-card">
-            <div class="m-t">🏪 自营授权店铺</div>
-            <div class="m-d">以授权身份运营自有店铺，共享月度清单与统一模板，系统辅助上下架、标题标签、价格库存同步，总部提供供给与履约能力背书。</div>
+            <div class="m-t">🏪 自营授权店铺 / 全案托管</div>
+            <div class="m-d">以授权身份运营自有店铺，共享月度清单与统一模板，系统辅助上下架、标题标签、价格库存同步；如需省心经营，可选择全案托管，由专业团队完成选品、上架、采购、履约与客服全流程运营。两种方式均由总部提供供给与履约能力背书。</div>
           </div>
           <div class="mini-card">
             <div class="m-t">🤝 分销伙伴</div>
             <div class="m-d">按准入标准合作，共享日本供给与履约能力；分佣结算规则清晰，月度对账、考核与清退机制明确。</div>
-          </div>
-          <div class="mini-card">
-            <div class="m-t">📦 全案托管</div>
-            <div class="m-d">由专业团队完成选品、上架、采购、履约与客服全流程运营，适合希望省心经营的合作方。</div>
           </div>
         </div>
       </div>
@@ -904,18 +903,6 @@ table.compact th,table.compact td{padding:6px 9px}
         <div class="faq"><div class="q">商品包装批次不同可以退吗？</div><div class="a">品牌库存商品的包装批次差异、细微色差不视为质量问题；图片由商品方提供，实物与描述一致即不支持无理由退货。如仓库检查发现错发漏发，或签收 24 小时内确认属仓库检查失误，可全额退款且退货物流费由本店承担。</div></div>
         <div class="faq"><div class="q">仓储超期会怎样？</div><div class="a">抵达日本仓后享 60 天免费仓储；超期进入 30 天有偿保管期，按每单 2 元/天计费；超存 90 天将自动选择无物流发货。</div></div>
         <div class="faq"><div class="q">哪些环节可以自动化，哪些必须人工？</div><div class="a">清单解析、商品数据同步、批量上下架、价格库存同步、订单与物流单号回传、异常告警与售后状态同步由 API 自动完成；整箱采购、批次复检、拆零组包、清关查验与客户沟通保留人工，确保品质与服务可控。</div></div>
-      </div>
-
-      <div class="card">
-        <h3>宣讲资料清单</h3>
-{copy_block('📎 可随方案一并提供的材料', '· 全流程方案宣讲册（本文件，可打印为 PDF）
-· 组织结构与专业分工说明
-· 全链路服务流程图（含 API 可对接标记）
-· 数字化对接能力清单
-· 客服话术库（运费补差 / 清关延误 / 超期提醒 / 批次差异）
-· 运费与增值服务价格表
-· 退换货规则与买前须知')}
-{copy_block('🚀 合作咨询引导话术', '我们提供从选品上架、采购履约到客服售后的完整闭环能力，货源来自日本株式会社 Trust 的月度特价库存清单，流程标准化、费用透明、节点可验收，商品与订单数据由 API 自动流转。您可以先了解 10 步服务流程与费用规则，再根据自身情况选择自营授权店铺、分销合作或全案托管方式，我们会有专属顾问为您对齐方案。')}
       </div>
 
       <div class="alert green">
