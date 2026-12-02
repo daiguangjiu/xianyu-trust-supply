@@ -472,6 +472,7 @@ th,td{vertical-align:middle!important}
                 <div class="u-h">01 货源对接与履约组 <span class="pill">仓储+客服合并</span></div>
                 <ul>
                   <li>Trust 月度清单对接：以批发合作身份完成整箱下单、缺货协调与批次问题沟通，把争议挡在出境之前</li>
+                  <li>原始商品素材交付：提供 Trust 平台的宝贝图、宝贝描述、价格等基础素材，按 SKU 打包同步中国侧</li>
                   <li>物流管理：到仓批次核对与拍照留档、拆零组包与加固、集货出库与转运交接</li>
                   <li>口径同步：箱规、日期、混装比例与异常当日回传，让中国侧实时掌握状态</li>
                 </ul>
@@ -525,6 +526,26 @@ th,td{vertical-align:middle!important}
       </div>
 
       <div class="card">
+        <h3>日本侧商品素材交付清单</h3>
+        <p class="lead">日本侧以 Trust 平台原始商品页为基础，按 SKU 向中国侧交付完整的基础素材包。中国侧在此基础上完成中文转化、模板化加工与平台化发布，双方分工明确、素材可溯源。</p>
+        <div class="tbl-wrap"><table class="compact">
+          <thead><tr><th style="width:118px">素材类别</th><th>交付内容</th><th style="width:210px">交付标准</th><th style="width:160px">中国侧用途</th></tr></thead>
+          <tbody>
+            <tr><td><b>宝贝图</b></td><td>商品主图、细节图、包装图、批次实拍图等 Trust 平台原始图片</td><td>原始高清图，不加水印、不二次修图；按 SKU 编号命名并打包归档</td><td>制作闲鱼标题主图、详情页与客服答疑配图</td></tr>
+            <tr><td><b>宝贝描述</b></td><td>日文原文商品名、品牌、规格、成分、产地、批次与混装说明</td><td>保留平台原文，附中文要点译文；日期与随机混装项单独标注</td><td>详情页文案、标题标签模板与客服话术库</td></tr>
+            <tr><td><b>价格数据</b></td><td>参考 / 定価、批发単価、入数箱规、日本境内运费口径</td><td>按清单原始字段提供，标明币种与更新日期，不以估算值替代</td><td>选品定价测算、到岸成本模型与毛利看板</td></tr>
+            <tr><td><b>商品标识</b></td><td>JAN 编码、Trust 商品编号、品类、品牌归属</td><td>与月度清单一致；无 JAN 的明确标注「なし」，不留空</td><td>建立 SKU 主数据、同款比价与库存同步</td></tr>
+            <tr><td><b>批次与日期</b></td><td>生产日期 / 保质期标注、随机混装款式比例、包装版本</td><td>按箱提供，附图片佐证；比例不确定的须书面说明</td><td>可售窗口测算、组合装设计与售后预期管理</td></tr>
+            <tr><td><b>异常说明</b></td><td>★ 标记、OPEN 定价、包装瑕疵、缺货替补等备注</td><td>逐项书面说明含义与适用范围，不用口头约定</td><td>风险前置拦截、上架准入判断与话术准备</td></tr>
+          </tbody>
+        </table></div>
+        <div class="alert blue" style="margin-top:12px">
+          <div class="a-t">📦 交付边界</div>
+          日本侧负责「素材真实、原始、完整、按时」；中国侧负责「中文转化、模板加工、合规审核与平台发布」。素材缺失或字段不明的 SKU 不进入上架池，补齐后再放行；素材更新时同步版本号与日期，避免多店使用不同批次图片与描述。
+        </div>
+      </div>
+
+      <div class="card">
         <h3>系统能力：四层效率引擎</h3>
         <div class="tbl-wrap">
           <table>
@@ -533,7 +554,7 @@ th,td{vertical-align:middle!important}
               <tr><td><b>① 闲鱼 API 打通</b></td><td>服务自营授权店铺</td><td>订单/支付/物流单号自动回传；异常单自动拦截告警；评价与售后状态同步</td></tr>
               <tr><td><b>② 授权店铺自动化</b></td><td>用系统管店</td><td>批量上下架、标题标签模板化；价格库存同步、下单后自动改价；统一总部模板减少漏改漏下架</td></tr>
               <tr><td><b>③ 运营数据后台</b></td><td>一套口径看全盘</td><td>单量/动销/毛利/结算统一入库；日出经营看板双区共用；按类目/SKU/店铺三维拆解</td></tr>
-              <tr><td><b>④ 货源清单数据对接</b></td><td>供给搬进系统</td><td>月度清单自动解析为 SKU 主数据；箱规、日期与价格映射同步；库存对齐防超卖错价</td></tr>
+              <tr><td><b>④ 货源清单数据对接</b></td><td>供给搬进系统</td><td>月度清单自动解析为 SKU 主数据；原始宝贝图与描述素材按 SKU 归档；箱规、日期与价格映射同步；库存对齐防超卖错价</td></tr>
             </tbody>
           </table>
         </div>
@@ -559,14 +580,14 @@ th,td{vertical-align:middle!important}
 <div class="step cust"><div class="s-n">1</div><div class="s-c">
           <div class="s-t">中国商品选品定款 <span class="who">中国侧 · 采购组</span><span class="api full">API 可对接</span></div>
           <div class="s-meta"><span>输入：<b>Trust 月度特价清单</b></span><span>输出：<b>选品表 + 定价测算</b></span></div>
-          <div class="s-d">从 Trust 月度特价清单中筛选商品，核对 JAN、箱规、批次数量、参考价与动销预期，控制起订量与资金占用，形成确认后的选品表。</div>
-          <div class="s-api">🔌 标准化 API 对接：月度清单自动解析为 SKU 主数据，箱规、日期与价格映射同步；选品数据回流运营数据后台供定价与补货判断。</div>
+          <div class="s-d">从 Trust 月度特价清单中筛选商品，并接收日本侧交付的原始素材包（宝贝图、宝贝描述、价格、JAN 与箱规），核对批次数量、参考价与动销预期，控制起订量与资金占用，形成确认后的选品表。</div>
+          <div class="s-api">🔌 标准化 API 对接：月度清单自动解析为 SKU 主数据，原始图片与描述素材按 SKU 归档入库，箱规、日期与价格映射同步；选品数据回流运营数据后台供定价与补货判断。</div>
         </div></div>
 <div class="step cust"><div class="s-n">2</div><div class="s-c">
           <div class="s-t">中国商品上架 <span class="who">中国侧 · 自营店铺组</span><span class="api full">API 可对接</span></div>
           <div class="s-meta"><span>系统：<b>模板化上架</b></span><span>输出：<b>可成交商品页</b></span></div>
-          <div class="s-d">按统一模板制作标题、主图、详情与标签，如实描述规格、批次与随机混装情况，标明运费规则与到货时效；定价改价、活动报名与频道位争取同步跟进，抢曝光。</div>
-          <div class="s-api">🔌 标准化 API 对接：闲鱼接口批量上下架、标题与标签模板化、价格与库存同步、下单后自动改价；异常单自动拦截告警。</div>
+          <div class="s-d">基于日本侧提供的 Trust 平台原始宝贝图、宝贝描述与价格素材，按统一模板制作标题、主图、详情与标签，如实描述规格、批次与随机混装情况，标明运费规则与到货时效；定价改价、活动报名与频道位争取同步跟进，抢曝光。</div>
+          <div class="s-api">🔌 标准化 API 对接：原始素材包按 SKU 自动匹配到商品页，闲鱼接口批量上下架、标题与标签模板化、价格与库存同步、下单后自动改价；异常单自动拦截告警。</div>
         </div></div>
 <div class="step svc"><div class="s-n">3</div><div class="s-c">
           <div class="s-t">客服接单与售前服务 <span class="who">中国侧 · 客服组</span><span class="api part">部分 API</span></div>
@@ -885,6 +906,7 @@ th,td{vertical-align:middle!important}
         <h3>合作支持清单</h3>
         <ul class="check">
           <li>共享 Trust 月度特价清单与选品池，持续更新类目、箱规与价格带</li>
+          <li>日本侧按 SKU 提供 Trust 平台原始商品素材包（宝贝图、宝贝描述、价格、JAN、箱规与批次信息），随月度清单同步交付</li>
           <li>统一商品模板、标题标签与详情页规范，降低内容门槛</li>
           <li>日本侧批发采购、到仓复检、仓储与拆零组包履约能力开放</li>
           <li>物流渠道、清关与代缴税方案支持</li>
